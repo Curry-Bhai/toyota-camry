@@ -216,3 +216,31 @@ Tested 2026-12-09 (Pelican + VEEPEAK, engine running). Do not retest these. They
 | 7C4 | 2170 | 7F 21 12 serviceNotSupported |
 | 7C4 | 21B8 | 7F 21 12 serviceNotSupported |
 | 7C4 | 21BA | 7F 21 12 serviceNotSupported |
+| 750/29 | 220102 | NO DATA (module did not reply) |
+| 750/29 | 220103 | NO DATA (module did not reply) |
+| 750/29 | 22102D | NO DATA (module did not reply) |
+| 750/29 | 22102E | NO DATA (module did not reply) |
+| 750/29 | 22102F | NO DATA (module did not reply) |
+| 750/29 | 221048 | NO DATA (module did not reply) |
+| 750/29 | 22104A | NO DATA (module did not reply) |
+| 750/29 | 22104C | NO DATA (module did not reply) |
+| 750/29 | 22104D | NO DATA (module did not reply) |
+| 750/29 | 22104F | NO DATA (module did not reply) |
+| 750/29 | 221051 | NO DATA (module did not reply) |
+| 750/29 | 221058 | NO DATA (module did not reply) |
+| 750/29 | 221059 | NO DATA (module did not reply) |
+| 750/29 | 22105A | NO DATA (module did not reply) |
+| 750/29 | 22105C | NO DATA (module did not reply) |
+| 750/29 | 22105E | NO DATA (module did not reply) |
+| 750/29 | 22105F | NO DATA (module did not reply) |
+| 750/29 | 221060 | NO DATA (module did not reply) |
+| 750/29 | 221061 | NO DATA (module did not reply) |
+| 750/29 | 221072 | NO DATA (module did not reply) |
+| 750/29 | 222804 | NO DATA (module did not reply) |
+| 750/29 | 222805 | NO DATA (module did not reply) |
+| 7A2 | 220102 | NO DATA (module did not reply) |
+| 790 | 220109 | 7F 22 31 requestOutOfRange |
+| 790 | 221023 | 7F 22 31 requestOutOfRange |
+| 791 | 220109 | 7F 22 31 requestOutOfRange |
+| 791 | 22101C | 7F 22 31 requestOutOfRange |
+| 7A1 | 2158 | 7F 21 12 serviceNotSupported |
