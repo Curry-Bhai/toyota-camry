@@ -218,5 +218,8 @@
   "tier2_probe": "For every other block 00-FF on each header, read only these low bytes first: 03, 02, 01, 41, 11, 21, 43, 20, 42, 27, 05, 0E. If any answers, promote that block to tier 1.",
   "tier3": "Only if tiers 1-2 find new blocks: full-scan promoted blocks. Do not scan blocks whose probes all fail.",
   "svc21": "Only 256 per target, so scan fully (8,192 reads)."
+ },
+ "batches_loaded": {
+  "batch1": "service 21, all 32 targets, minus known/rejected (7,845 commands) added to signalsets/v3/default.json as CAMRY_X_<hdr>[_<eax>]_21<pid>_B0 with name starting 'BIGSCAN'"
  }
 }
