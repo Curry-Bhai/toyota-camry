@@ -41,7 +41,11 @@ Caution: the 7A1 mask does not list 98, but 7A1 21 98 is in the fork as working,
 - 780 210E, 2121, 2122: `7F 21 33` (security access denied). Do not retry.
 - 700, 701, 790, 791, 7B0, 7C0: `7F 21 11` for every service 21 read.
 
-## New candidates the masks point to (not yet read)
+## Mask predictions confirmed by live reads (scan log)
+
+Every PID the masks listed for 7C4, 7D0 and 7B3 that was read answered: 7C4 212B 212C 2155 2161 217E 217F 2183 2189 219A 21B3 21E2; 7D0 2121 2122 2127 2141 2142 2154 2161 2163 2164 21E1 21E2; 7B3 2105 2106 2107 21E2. 24 of 24 predicted PIDs answered on first try. Pelican's parameter value was null for some of these even though the car replied, so the scan log is the source of truth. Values are not scaled yet. Reads missing from the log were dropped, not failed.
+
+## Was: candidates the masks pointed to
 
 - 7C4: 21 2B 2C 55 61 7E 7F 80 83 89 9A B3 E2
 - 7D0: 21 22 27 41 42 54 61 63 64 E1 E2
