@@ -63,3 +63,10 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 - Parallel test: batches of 20, 40 and 80 reads all went out one at a time at about 0.3 s per read (about 3.3 a second), so sending more at once gave no speedup. No reads were dropped at 20, 40 or 80. The scan log lagged behind by tens of seconds at 40 and 80, so the replies had to be read from the log afterwards.
 - Pelican's own polling (7DF mode 01, 700/701/7C4/750 reads) runs in between the scan reads.
 - Remaining at this speed: about 7,400 tier 1 reads is about 37 minutes of car time, tier 2 is about 8 hours. Not yet run.
+
+## Run 2 batch 1 (scan group BIGSCAN-b0001, 700 blocks 10-11, 15): 304 of 400 reads logged
+
+- Answered (new): 221004, 221010 (multi-frame), 221040, 22105B, 22105F, 221066, 221067, 221081, 221082, 221083, 221150, 2211A5, 2211AE. Unscaled.
+- Rejected `7F 22 31`: 291. No NO DATA.
+- The other 96 reads of the batch (list in bigscan_batches/batch_0001_unread_tail.txt) were not reached because I switched the group off after about 100 seconds. They still need to be run.
+- Cost per 400-read batch in chat: about 22,000 tokens (typing the ids, Pelican echoing them back, reading the log). Reading the log is cheap when the result is large enough to be saved to a file and filtered there.
