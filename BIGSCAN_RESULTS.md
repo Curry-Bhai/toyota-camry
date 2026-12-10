@@ -100,3 +100,6 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 
 ## Run 2 batch 7 rerun (790 22016F-22120B, all 400 from scratch, car on)
 - 400 of 400 logged: 372 rejected, 28 answered (unscaled, replies from 798): 790 221000 (multi-frame), 221001-221007, 22100B, 22100E, 221011, 221013-221017, 221019, 22101A, 22101D, 221200 (multi-frame), 221203-22120A. 790 22016F-2201FF were all rejected. This replaces the partial batch 7 result above.
+
+## Run 2 batch 8 (790 22120C-22139D)
+- 400 of 400 logged: 367 rejected, 33 answered (unscaled, replies from 798): 221220, 221221, 221222, 221223, 221224, 221225, 221226, 221227, 221228, 221229, 22122A, 22122C, 22122E, 22122F, 221260, 221261, 221262, 221263, 221264, 221265, 221266, 221267, 221268, 221269, 22126A, 22126B, 22126D, 22126E, 221290, 221291, 221292, 221293, 221300 (221300 is multi-frame).
