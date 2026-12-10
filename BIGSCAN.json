@@ -220,6 +220,6 @@
   "svc21": "Only 256 per target, so scan fully (8,192 reads)."
  },
  "batches_loaded": {
-  "batch1": "service 21, all 32 targets, minus known/rejected (7,845 commands) added to signalsets/v3/default.json as CAMRY_X_<hdr>[_<eax>]_21<pid>_B0 with name starting 'BIGSCAN'"
+  "all": "Dec 10: batch 1 removed and all 113,216 reads from BIGSCAN_update.txt (minus known/rejected) added to signalsets/v3/default.json; names start with 'BIGSCAN'"
  }
 }
