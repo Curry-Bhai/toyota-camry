@@ -4,6 +4,16 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
+{ "hdr": "700", "rax": "708", "cmd": {"22": "109C"}, "freq": 1,
+  "signals": [{"id": "CAMRY_X_700_22109C_B0", "path": "Experimental", "fmt": {"bix": 0, "len": 8, "max": 255, "unit": "scalar"}, "name": "Candidate 700 22109C first data byte (untested, web search Dec 10 2026: RAV4 Prime oil pressure variant; sibling of 22109D)"}]},
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "41"}, "freq": 1,
+  "signals": [{"id": "CAMRY_X_7B0_2141_B0", "path": "Experimental", "fmt": {"bix": 0, "len": 8, "max": 255, "unit": "scalar"}, "name": "Candidate 7B0 2141 first data byte (untested, web search Dec 10 2026: web search find; brake/VSC module)"}]},
+{ "hdr": "701", "rax": "709", "cmd": {"22": "1621"}, "freq": 1,
+  "signals": [{"id": "CAMRY_X_701_221621_B0", "path": "Experimental", "fmt": {"bix": 0, "len": 8, "max": 255, "unit": "scalar"}, "name": "Candidate 701 221621 first data byte (untested, web search Dec 10 2026: sibling of 700 221621 gear)"}]},
+{ "hdr": "750", "rax": "758", "eax": "2A", "cmd": {"21": "05"}, "freq": 1,
+  "signals": [{"id": "CAMRY_X_750_2A_2105_B0", "path": "Experimental", "fmt": {"bix": 0, "len": 8, "max": 255, "unit": "scalar"}, "name": "Candidate 750 2105 first data byte (untested, web search Dec 10 2026: Techstream-style TPMS read next to 2104)"}]},
+{ "hdr": "741", "rax": "749", "cmd": {"21": "31"}, "freq": 1,
+  "signals": [{"id": "CAMRY_X_741_2131_B0", "path": "Experimental", "fmt": {"bix": 0, "len": 8, "max": 255, "unit": "scalar"}, "name": "Candidate 741 2131 first data byte (untested, web search Dec 10 2026: AWD front diff temp; likely absent on FWD)"}]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "0103"}, "freq": 30, "dbgfilter": { "to": 2019, "years": [2021], "from": 2027 },
   "signals": [
     {"id": "CAMRY_ENG_ODO_RAW", "path": "Trips", "fmt": {"bix": 8, "len": 24, "max": 16777215, "unit": "scalar" }, "name": "Odometer, in the cluster's unit"},
