@@ -88,3 +88,6 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 
 ## Run 2 batch 4 (700 blocks 1F, 28, 2B start)
 - 367 of 400 logged: 364 rejected, 3 answered (new, unscaled): 222800 (multi-frame), 222828, 222B00 (multi-frame). The last 33 reads (222B1B-222B3B) did not appear in the log and are rerun in the next batch.
+
+## Run 2 batch 5 (700 222B1B-222BFE, 701 220101-2201CE)
+- 372 of 433 logged: 369 rejected, 3 answered (new, unscaled): 700 222BFE, 701 220101 (multi-frame), 701 220102 (multi-frame). 701 220192-2201CE (61 reads) were not logged and are rerun next.
