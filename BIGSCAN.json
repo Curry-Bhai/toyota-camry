@@ -1,0 +1,170 @@
+{
+ "_readme": "NOT USED until the user asks. Full-range read-only scan plan. Not part of signalsets/v3/default.json, so Pelican does not load it. Only services 21 and 22 are listed (reads). Never services 2C, 2E, 2F, 31, 14, 10, 11, 27 or any write/control service.",
+ "targets": [
+  {
+   "hdr": "700",
+   "rax": "708"
+  },
+  {
+   "hdr": "701",
+   "rax": "709"
+  },
+  {
+   "hdr": "705",
+   "rax": "70D"
+  },
+  {
+   "hdr": "724",
+   "rax": "72C"
+  },
+  {
+   "hdr": "726",
+   "rax": "72E"
+  },
+  {
+   "hdr": "741",
+   "rax": "749"
+  },
+  {
+   "hdr": "780",
+   "rax": "788"
+  },
+  {
+   "hdr": "790",
+   "rax": "798"
+  },
+  {
+   "hdr": "791",
+   "rax": "799"
+  },
+  {
+   "hdr": "793",
+   "rax": "79B"
+  },
+  {
+   "hdr": "7A1",
+   "rax": "7A9"
+  },
+  {
+   "hdr": "7A2",
+   "rax": "7AA"
+  },
+  {
+   "hdr": "7A3",
+   "rax": "7AB"
+  },
+  {
+   "hdr": "7B0",
+   "rax": "7B8"
+  },
+  {
+   "hdr": "7B3",
+   "rax": "7BB"
+  },
+  {
+   "hdr": "7C0",
+   "rax": "7C8"
+  },
+  {
+   "hdr": "7C4",
+   "rax": "7CC"
+  },
+  {
+   "hdr": "7D0",
+   "rax": "7D8"
+  },
+  {
+   "hdr": "7E0",
+   "rax": "7E8"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "0F"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "2A"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "40"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "41"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "42"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "6D"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "79"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "7A"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "7C"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "AD"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "B8"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "C7"
+  },
+  {
+   "hdr": "750",
+   "rax": "758",
+   "eax": "E9"
+  }
+ ],
+ "ranges": [
+  {
+   "svc": "21",
+   "pid_bytes": 1,
+   "from": "00",
+   "to": "FF",
+   "count_per_target": 256
+  },
+  {
+   "svc": "22",
+   "pid_bytes": 2,
+   "from": "0000",
+   "to": "FFFF",
+   "count_per_target": 65536
+  }
+ ],
+ "totals": {
+  "targets": 32,
+  "svc21": 8192,
+  "svc22": 2097152,
+  "all": 2105344
+ },
+ "skip_known": "Skip ids already in signalsets/v3/default.json or NOT_WORKING.md.",
+ "note": "7E0/7E1 never answered on this car. 750 extended addresses listed are only the 13 seen so far; its extended address space (00-FF) is untested."
+}
