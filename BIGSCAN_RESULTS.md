@@ -85,3 +85,6 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 - 221B9F and 221BA8 only looked answered: the log showed the tail frame of the previous PID, and they were rejected.
 - 220103, 221002, 22107B, 221621, 221F2F, 221F5C also appear in the log but Pelican already polls them.
 - Group BIGSCAN-b0003 is disabled.
+
+## Run 2 batch 4 (700 blocks 1F, 28, 2B start)
+- 367 of 400 logged: 364 rejected, 3 answered (new, unscaled): 222800 (multi-frame), 222828, 222B00 (multi-frame). The last 33 reads (222B1B-222B3B) did not appear in the log and are rerun in the next batch.
