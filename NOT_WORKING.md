@@ -244,3 +244,229 @@ Tested 2026-12-09 (Pelican + VEEPEAK, engine running). Do not retest these. They
 | 791 | 220109 | 7F 22 31 requestOutOfRange |
 | 791 | 22101C | 7F 22 31 requestOutOfRange |
 | 7A1 | 2158 | 7F 21 12 serviceNotSupported |
+| 700 | 22100E | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 221075 | rejected or no data in earlier tests (NEG31) |
+| 700 | 22109A | rejected or no data in earlier tests (NEG31) |
+| 700 | 2210C6 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 2210F6 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 221105 | rejected or no data in earlier tests (NEG31) |
+| 700 | 22112B | rejected or no data in earlier tests (NEG31) |
+| 700 | 22112C | rejected or no data in earlier tests (NEG31) |
+| 700 | 22112F | rejected or no data in earlier tests (NEG31) |
+| 700 | 221131 | rejected or no data in earlier tests (NEG31) |
+| 700 | 22113C | rejected or no data in earlier tests (NEG31) |
+| 700 | 22113E | rejected or no data in earlier tests (NEG31) |
+| 700 | 221141 | rejected or no data in earlier tests (NEG31) |
+| 700 | 22118B | rejected or no data in earlier tests (NEG31) |
+| 700 | 22119C | rejected or no data in earlier tests (NEG31) |
+| 700 | 2211AF | rejected or no data in earlier tests (NEG31) |
+| 700 | 2211B8 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2211C4 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2211C5 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2211CD | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215E5 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215E7 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215E8 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215EE | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215F0 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215F6 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215F7 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2215F8 | rejected or no data in earlier tests (NEG31) |
+| 700 | 221622 | rejected or no data in earlier tests (NEG31) |
+| 700 | 221628 | rejected or no data in earlier tests (NEG31) |
+| 700 | 221638 | rejected or no data in earlier tests (NEG31) |
+| 700 | 221AA0 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 221AAA | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 221AC0 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 221F3D | rejected or no data in earlier tests (NEG31) |
+| 700 | 221F3F | rejected or no data in earlier tests (NEG31) |
+| 700 | 221F77 | rejected or no data in earlier tests (NEG31) |
+| 700 | 221FF8 | rejected or no data in earlier tests (NEG31) |
+| 700 | 222820 | rejected or no data in earlier tests (NEG31) |
+| 700 | 2238D5 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 2238D7 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 227A0E | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 227AD8 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 227ADA | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 227AEC | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 227AF8 | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 227AFA | 7F 22 31 requestOutOfRange (round 2) |
+| 700 | 22F197 | rejected or no data in earlier tests (NEG31) |
+| 700 | 22F19D | rejected or no data in earlier tests (NEG31) |
+| 701 | 221614 | rejected or no data in earlier tests (NEG31) |
+| 701 | 221616 | rejected or no data in earlier tests (NEG31) |
+| 701 | 221618 | rejected or no data in earlier tests (NEG31) |
+| 701 | 22161A | rejected or no data in earlier tests (NEG31) |
+| 701 | 221622 | rejected or no data in earlier tests (NEG31) |
+| 701 | 221628 | rejected or no data in earlier tests (NEG31) |
+| 701 | 221634 | rejected or no data in earlier tests (NEG31) |
+| 701 | 221AAA | 7F 22 31 requestOutOfRange (round 2) |
+| 701 | 221AC0 | 7F 22 31 requestOutOfRange (round 2) |
+| 701 | 22F197 | rejected or no data in earlier tests (NEG31) |
+| 750/2A | 211A | 7F 22 31 requestOutOfRange (round 2) |
+| 750/2A | 2138 | 7F 22 31 requestOutOfRange (round 2) |
+| 750/2A | 2148 | 7F 22 31 requestOutOfRange (round 2) |
+| 750/2A | 218A | 7F 22 31 requestOutOfRange (round 2) |
+| 750/2A | 2190 | 7F 22 31 requestOutOfRange (round 2) |
+| 750/2A | 221004 | rejected or no data in earlier tests (NEG11) |
+| 750/2A | 221005 | rejected or no data in earlier tests (NEG11) |
+| 750/2A | 222021 | rejected or no data in earlier tests (NEG11) |
+| 750/2A | 22F197 | rejected or no data in earlier tests (NEG11) |
+| 780 | 22F197 | rejected or no data in earlier tests (NEG10) |
+| 7A2 | 220103 | 7A2 module NO DATA (cycle 2) |
+| 7A2 | 220109 | 7A2 module NO DATA (cycle 2) |
+| 7A2 | 221001 | 7A2 module NO DATA (cycle 2) |
+| 7A2 | 221005 | 7A2 module NO DATA (cycle 2) |
+| 7B0 | 2103 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2105 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2106 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2107 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 211D | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 211F | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2121 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 213C | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 213D | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2142 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2146 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2147 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2148 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 2158 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 215A | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 215F | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 21A1 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 21A3 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 21A6 | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 21BC | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 21BE | rejected or no data in earlier tests (NEG11) |
+| 7B0 | 221006 | rejected or no data in earlier tests (NEG31) |
+| 7B0 | 221045 | 7F 22 31 requestOutOfRange (round 2) |
+| 7B0 | 22104C | 7F 22 31 requestOutOfRange (round 2) |
+| 7B1 | 220103 | rejected or no data in earlier tests (NO DATA) |
+| 7B1 | 221003 | rejected or no data in earlier tests (NO DATA) |
+| 7B1 | 221009 | rejected or no data in earlier tests (NO DATA) |
+| 7B1 | 22100E | rejected or no data in earlier tests (NO DATA) |
+| 7B1 | 22100F | rejected or no data in earlier tests (NO DATA) |
+| 7B1 | 221026 | rejected or no data in earlier tests (NO DATA) |
+| 7B3 | 221004 | rejected or no data in earlier tests (NEG11) |
+| 7C0 | 2112 | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 2113 | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 2121 | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 2123 | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 2141 | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 2168 | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 21A1 | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 21A7 | rejected or no data in earlier tests (NEG11) |
+| 7C0 | 21AC | rejected or no data in earlier tests (NEG11,NO DATA) |
+| 7C0 | 21E0 | 7F 22 31 requestOutOfRange (round 2) |
+| 7C0 | 221023 | 7F 22 31 requestOutOfRange (round 2) |
+| 7C0 | 221082 | 7F 22 31 requestOutOfRange (round 2) |
+| 7C0 | 22F197 | rejected or no data in earlier tests (NEG31) |
+| 7C4 | 2129 | rejected or no data in earlier tests (NEG12) |
+| 7C4 | 2149 | rejected or no data in earlier tests (NEG12) |
+| 7C4 | 214A | rejected or no data in earlier tests (NEG12) |
+| 7C4 | 21AF | rejected or no data in earlier tests (NEG12) |
+| 7C4 | 21B1 | rejected or no data in earlier tests (NEG12) |
+| 7C4 | 21EB | 7F 22 31 requestOutOfRange (round 2) |
+| 7C4 | 221001 | 7F 22 31 requestOutOfRange (round 2) |
+| 7C4 | 221002 | 7F 22 31 requestOutOfRange (round 2) |
+| 7C4 | 221036 | 7F 22 31 requestOutOfRange (round 2) |
+| 7C4 | 222801 | 7F 22 31 requestOutOfRange (round 2) |
+| 7C4 | 22F197 | rejected or no data in earlier tests (NEG11) |
+| 7D0 | 22F197 | rejected or no data in earlier tests (NEG11) |
+| 7E0 | 0187 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 2101 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2103 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2104 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2105 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2106 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2107 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 210D | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 210E | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 210F | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2110 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2111 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2114 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2121 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2124 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2125 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2128 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 212E | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2131 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2137 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2139 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 213A | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 213C | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 213E | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2141 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2142 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2144 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2145 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2147 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2149 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2151 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2152 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2154 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2181 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2182 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2183 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 2185 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21B2 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21BD | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21BE | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21C1 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21D3 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21D9 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21DA | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21DD | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21E1 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21E3 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21E4 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21E6 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21E7 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21ED | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 21F3 | rejected or no data in earlier tests (NO DATA) |
+| 7E0 | 22032B | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 220393 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 220415 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 221310 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 221E1F | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22DD01 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F404 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F406 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F407 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F40B | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F40C | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F40D | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F40F | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F41F | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F421 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F42F | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F430 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F431 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F43C | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F443 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F462 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F463 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E0 | 22F4A6 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E1 | 0101 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0104 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0105 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 010C | 7F 22 31 requestOutOfRange (round 2) |
+| 7E1 | 010D | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 010F | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0111 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 011C | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 011F | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0121 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0130 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0131 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0141 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0142 | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0146 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E1 | 014D | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 014E | no reply in log (round 2; 7E1 direct) |
+| 7E1 | 0165 | 7F 22 31 requestOutOfRange (round 2) |
+| 7E1 | 2182 | rejected or no data in earlier tests (NO DATA) |
+| 7E1 | 21D9 | rejected or no data in earlier tests (NO DATA) |
+| 7E1 | 21DA | rejected or no data in earlier tests (NO DATA) |
+| 7E1 | 221E1C | no reply in log (round 2; 7E1 direct) |
