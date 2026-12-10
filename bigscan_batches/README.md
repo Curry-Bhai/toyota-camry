@@ -1,0 +1,1 @@
+BIGSCAN batches: 400 read-only PIDs per file, in run order (tier 1 service 22 blocks, then tier 2 probes, then remaining service 21). One id per line (ids exist in signalsets/v3/default.json). Known/rejected PIDs and 700 block 01 are already removed. Run each as a Pelican scan group (turbo), then check the scan log.
