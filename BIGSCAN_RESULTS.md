@@ -1,0 +1,54 @@
+# BIGSCAN results (Dec 10 2026, engine running, VEEPEAK, session 9118BD91)
+
+Only reads were sent (service 21). Raw replies come from the Pelican scan log, not the parameter values.
+Speed: about 3 reads per second, one at a time. Some reads in each batch were dropped and had to be resent.
+This is a small slice of BIGSCAN (service 21 probes and bitmask chains), not the full scan.
+
+## Service 21 support per module (read of 21 00)
+
+| Header | 21 00 reply | Meaning |
+|---|---|---|
+| 700, 701, 790, 791, 7B0, 7C0 | `7F 21 11` | service 21 not supported. Skip all service 21 reads here |
+| 705, 724, 726, 741, 793, 7A2, 7A3 | NO DATA | no reply to 21 00 (module absent, asleep or not using service 21) |
+| 750 ext 0F 2A 40 41 42 6D 79 7A 7C AD B8 C7 E9 | NO DATA | 21 00 not answered. 750/2A still answers 2116, 2130, so NO DATA on 21 00 does not prove the module is silent |
+| 780 | answers | supports service 21 (airbag) |
+| 7A1 | answers | supports service 21 |
+| 7B3 | answers | supports service 21 |
+| 7C4 | answers | supports service 21 |
+| 7D0 | answers | supports service 21 |
+| 7E0 | not logged | read was dropped or not logged, not tested |
+
+## Supported-PID bitmasks (21 00, 20, 40 ... E0 chains)
+
+Each reply is 4 bytes; bit 1 of the first byte is PID +1 of the block start.
+- 780: 01 03 04 05 06 09 0A 0B 0C 0E | 21 22 23 25. Chain ends (2140 = 00000000).
+- 7A1: 03-08 09 0A 0C 0E 0F 15 16 17 19 | 24 25 29 | 41 42 44-48 4A 57 5A 5D 5E 5F. 2160 = 00000000.
+- 7B3: 03 04 05 06 07 | E1 E2.
+- 7C4: 21 22 24 25 26 2B 2C 3C 3D | 41-44 4B 4C 53 55 | 61 7C 7E 7F 80 | 81-84 86 89 91 92 98 9A B3 | DA E1 E2.
+- 7D0: 21 22 27 | 41 42 54 | 61-64 | E1 E2.
+Caution: the 7A1 mask does not list 98, but 7A1 21 98 is in the fork as working, so a mask does not list everything.
+
+## Reads that answered (this round)
+
+- 780: 2101, 2103, 2106, 2109, 210A, 210B, 210C, 2123, 2125 (2103/2109/210C look like ASCII ID strings; 2123 is a long reply of zeros).
+- 780 2100/2120/2140 (the masks above).
+- 7A1: 2100, 2119, 2120, 2140, 215F (new, multi-frame), 2160.
+- 7B3: 2100 and the 2120-21E0 masks.
+- 7C4 and 7D0: all mask reads 2100-21E0.
+
+## Rejected
+
+- 780 210E, 2121, 2122: `7F 21 33` (security access denied). Do not retry.
+- 700, 701, 790, 791, 7B0, 7C0: `7F 21 11` for every service 21 read.
+
+## New candidates the masks point to (not yet read)
+
+- 7C4: 21 2B 2C 55 61 7E 7F 80 83 89 9A B3 E2
+- 7D0: 21 22 27 41 42 54 61 63 64 E1 E2
+- 7B3: 05 06 07 E2
+- 7A1: none beyond 215F
+- 780: 2121-2125 are partly security-locked
+
+## Not done
+
+Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
