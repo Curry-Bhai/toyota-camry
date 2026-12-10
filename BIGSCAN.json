@@ -166,5 +166,57 @@
   "all": 2105344
  },
  "skip_known": "Skip ids already in signalsets/v3/default.json or NOT_WORKING.md.",
- "note": "7E0/7E1 never answered on this car. 750 extended addresses listed are only the 13 seen so far; its extended address space (00-FF) is untested."
+ "note": "7E0/7E1 never answered on this car. 750 extended addresses listed are only the 13 seen so far; its extended address space (00-FF) is untested.",
+ "priority_plan": {
+  "finding": "Working PIDs are NOT contiguous. They cluster in 256-wide blocks (the first byte of a 2-byte PID) and are sparse inside a block (e.g. 700 has 60 answering PIDs in block 10 but 57 rejected ones in the same block). So 'below the highest hit means it works' is false; 'a block with a hit probably has more hits' is true.",
+  "tier1_svc22_blocks_with_hits_scan_full_block": {
+   "700": [
+    "01",
+    "10",
+    "11",
+    "15",
+    "16",
+    "1B",
+    "1F",
+    "28",
+    "2B"
+   ],
+   "701": [
+    "01",
+    "16"
+   ],
+   "790": [
+    "01",
+    "10",
+    "12",
+    "13"
+   ],
+   "791": [
+    "01",
+    "10",
+    "20"
+   ],
+   "7B0": [
+    "01",
+    "10",
+    "28"
+   ],
+   "7C0": [
+    "01",
+    "10",
+    "11",
+    "12",
+    "14",
+    "15",
+    "20",
+    "28",
+    "29",
+    "2A"
+   ]
+  },
+  "tier1_reads_before_removing_known": 7936,
+  "tier2_probe": "For every other block 00-FF on each header, read only these low bytes first: 03, 02, 01, 41, 11, 21, 43, 20, 42, 27, 05, 0E. If any answers, promote that block to tier 1.",
+  "tier3": "Only if tiers 1-2 find new blocks: full-scan promoted blocks. Do not scan blocks whose probes all fail.",
+  "svc21": "Only 256 per target, so scan fully (8,192 reads)."
+ }
 }
