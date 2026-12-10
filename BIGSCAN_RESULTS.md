@@ -70,3 +70,10 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 - Rejected `7F 22 31`: 291. No NO DATA.
 - The other 96 reads of the batch (list in bigscan_batches/batch_0001_unread_tail.txt) were not reached because I switched the group off after about 100 seconds. They still need to be run.
 - Cost per 400-read batch in chat: about 22,000 tokens (typing the ids, Pelican echoing them back, reading the log). Reading the log is cheap when the result is large enough to be saved to a file and filtered there.
+
+## Run 2 batch 2 (group BIGSCAN-b0002: batch 1 tail + batch 2, 700 blocks 11, 15, 16)
+
+- Batch 1 tail (2211C9-22152C) is now complete: 0 new answers.
+- Answered (new, unscaled): 2215EC (multi-frame), 2215ED (multi-frame), 2215F9, 2215FD, 2215FE, 2215FF, 221601, 22160D, 22162D.
+- The car was switched off partway through. Every read from 22165C onward returned NO DATA. That means the car was off, not that the PIDs are unsupported. The 113 reads are in bigscan_batches/batch_0002_redo_after_car_off.txt and must be run again.
+- Group BIGSCAN-b0002 is disabled.
