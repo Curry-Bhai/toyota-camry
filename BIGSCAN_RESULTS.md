@@ -56,3 +56,10 @@ Every PID the masks listed for 7C4, 7D0 and 7B3 that was read answered: 7C4 212B
 ## Not done
 
 Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
+
+## Run 2 (Dec 10, session 3102646A): service 22, tier 1, 700 block 01, parallel test
+
+- Answered: 220101, 220105, 220107 (all multi-frame, unscaled). Rejected `7F 22 31`: 220104, 220108-220117 and 220118-22015A (checked in the scan log).
+- Parallel test: batches of 20, 40 and 80 reads all went out one at a time at about 0.3 s per read (about 3.3 a second), so sending more at once gave no speedup. No reads were dropped at 20, 40 or 80. The scan log lagged behind by tens of seconds at 40 and 80, so the replies had to be read from the log afterwards.
+- Pelican's own polling (7DF mode 01, 700/701/7C4/750 reads) runs in between the scan reads.
+- Remaining at this speed: about 7,400 tier 1 reads is about 37 minutes of car time, tier 2 is about 8 hours. Not yet run.
