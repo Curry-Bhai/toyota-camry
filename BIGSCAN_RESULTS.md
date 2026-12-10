@@ -106,3 +106,7 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 
 ## Run 2 batch 9 (790 22139E-2213FE, 791 220100-22103B)
 - 400 of 400 logged: 384 rejected, 16 answered (unscaled, replies from 799 for 791): 790 2213FE, 791 220100, 791 220101, 791 221000, 791 221001, 791 221002, 791 221003, 791 221005, 791 221006, 791 221007, 791 22100A, 791 22100C, 791 22100D, 791 221016, 791 22101E, 791 22101F. 791 220100, 220101, 221000 and 221007 are multi-frame.
+
+## Run 2 batch 10 (791 22103C-2220CC)
+- 400 of 400 logged: 399 rejected, 0 NO DATA, 1 answered (unscaled): 222000. Unlogged: none.
+- Stopped here at the user's request ("Do the final batch and then stop"). Next batch is batch_0011.txt.
