@@ -79,3 +79,12 @@ Data bytes exclude the 62 and PID echo. 'Changed' = byte positions (0-based) tha
 | 222BFE | 2 | fixed | 0000 |
 
 Findings: the 1B block returns long, mostly constant byte strings (up to 109 bytes), which looks like stored data or configuration, not live sensor values. Only 221BAD (byte 3), 221BEA (byte 5) and 221BF7 (byte 15) changed, so those three are the only candidates for live values. A few (221B8B, 221B9B, 221B9D, 221B9E, 221BA7, 221BDC, 221BDE) came back with different frame order between reads, so I could not compare them byte by byte. Meaning of any byte is unconfirmed.
+
+## Decode pass 2: batches 8-10 (790 221220-2213FE, 791 220100-222000)
+Source: scan log session 26FB63EC, car running (idle/warm), each PID read 2-4 times about 2 minutes apart. Raw hex only; nothing here is confirmed as a unit or scale.
+- 790 (replies from 798): 28 PIDs in 221220-221293 return 3 data bytes `80 00 00` (e.g. 221220, 221260, 221268), with small variations: 221222/221229/22122x end `2C/9C/A8/C8/E8/F8` in the first byte, 221291 returns `1F C0 0`. 221224 and 22122x single-byte-style replies (`46 21 22 40 0`) are 2-byte. All 28 gave identical values on every read, so they look like fixed flags or status words. 221300 is a multi-frame all-zero block; 2213FE returns one byte `08`.
+- 791 (replies from 799): 221001 `01 01`, 221002 `80 80`, 221003 `03`, 221005 `80 00`, 221006 `80 80`, 22100A `00 00`, 22100D `00`, 221016 `01`, 22101E `80 80`, 22101F `01`. Identical on every read, so fixed or idle-state values. 220100, 220101, 221000, 221007 and 222000 are multi-frame (mostly zero bytes, 221000 starts `FF FC 1C`, 221007 starts `7F 81 8F`).
+- Only one PID changed: 791 22100C. Reads: `0A 6F` (t=722 s) then `0A 58` (t=834 s), i.e. 2671 then 2648 as a 16-bit number (23 apart). The scale and unit are NOT known; a slowly drifting 16-bit value fits a sensor or counter, but two samples cannot show which.
+- Many `80 00` / `80 80` values look like the common "centered at 0x80" pattern (0x80 as zero or neutral). That is a pattern seen in other Toyota PIDs, not something confirmed here.
+
+Not confirmed: any name, unit or scale for any PID in this file. To decode further I need repeated reads with the engine running while I change one thing at a time (idle, rev, drive), logging 791 22100C first.
