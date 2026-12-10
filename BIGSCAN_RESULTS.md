@@ -94,3 +94,6 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 
 ## Run 2 batch 6 (701 220192-2201FF, 221601-2216FF; 790 220100-22016E; includes 61 redo from batch 5)
 - 461 of 461 logged: 455 rejected, 6 answered (unscaled): 701 221601, 221602, 221603, 221604; 790 220100 and 220101 (790 replies from 798, multi-frame). The 61 batch-5 redo reads were all rejected.
+
+## Run 2 batch 7 (790 22016F-22120B): STOPPED, car turned off
+- 790 22016F-2201AD (63 reads) logged: all rejected, 0 answered. From 790 2201AE onward every read returned NO DATA (car off), so those 337 reads are not tested. Redo list: bigscan_batches/batch_0007_redo_after_car_off.txt. Batches 8 onward not started.
