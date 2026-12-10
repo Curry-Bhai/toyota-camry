@@ -77,3 +77,11 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 - Answered (new, unscaled): 2215EC (multi-frame), 2215ED (multi-frame), 2215F9, 2215FD, 2215FE, 2215FF, 221601, 22160D, 22162D.
 - The car was switched off partway through. Every read from 22165C onward returned NO DATA. That means the car was off, not that the PIDs are unsupported. The 113 reads are in bigscan_batches/batch_0002_redo_after_car_off.txt and must be run again.
 - Group BIGSCAN-b0002 is disabled.
+
+## Run 2 batch 3 (group BIGSCAN-b0003: 113 redo reads + batch 3, 700 blocks 16, 1B, 1F)
+
+- All 513 reads logged (new session 6A4CBB1C). 477 rejected `7F 22 31`, 0 NO DATA. The redo reads 22165C-2216CC: all rejected.
+- Block 1B is dense on the engine ECU (700). Answered (new, unscaled, most multi-frame), 37 PIDs: 221B8B 221B90 221B9B 221B9C 221B9D 221B9E 221BA7 221BAB 221BAD 221BC6 221BC7 221BCE 221BD7 221BDC 221BDD 221BDE 221BDF 221BE5 221BE6 221BE9 221BEA 221BED 221BEF 221BF0 221BF1 221BF3 221BF4 221BF5 221BF6 221BF7 221BF8 221BF9 221BFA 221BFB 221BFD 221BFE 221BFF.
+- 221B9F and 221BA8 only looked answered: the log showed the tail frame of the previous PID, and they were rejected.
+- 220103, 221002, 22107B, 221621, 221F2F, 221F5C also appear in the log but Pelican already polls them.
+- Group BIGSCAN-b0003 is disabled.
