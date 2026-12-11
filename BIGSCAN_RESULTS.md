@@ -164,3 +164,12 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 - 790: 222001 (`C0`), 222002 (`80`)
 - 791: 221201 (multi-frame), 221202, 221203, 221205, 22120E, 221211, 221220, 221221, 221227, 221241, 221242
 Note: 791 block 12 answers 10 of 12 probes, so expand it fully (it is in the full-block list). No units or meanings confirmed.
+
+## v4 list - batch 21 (700/701/790/791/7B0 hit-block reads), session D5E008DF
+400/400 logged, 330 rejected, 0 NO DATA, 70 answered (17.5%; earlier batches were about 1.5%).
+- 700: 220100, 220101, 220102, 220105, 221000, 221011, 221015, 22101B, 22101D, 22101F, 221F01, 221F05, 221F11, 221F21, 221F41, 221F42, 222000, 222801, 222802
+- 701: 220100, 221000, 221010, 22101A, 221621, 222A00, 222B00
+- 790: 220102, 220103, 22100A, 22100C, 22100D, 221010, 22101B, 22101E, 222000
+- 791: 220102, 220103, 221004, 22100B, 22100E, 221014, 221015, 22101D, 221200, 221204, 221206, 221209, 22120A, 221222, 221223, 221224, 221225, 221226, 22122A, 22122C, 22122F, 221260, 221261, 221262, 221263, 221264, 221265, 221266, 221F01, 222001, 222800, 222801
+- 7B0: 220100, 220102, 220103
+Support bitmasks: reads of xx00 (e.g. 220100, 221000, 221200, 222000) return a 32-byte map of which PIDs in that block exist (MSB first, bit i = low byte i+1). Checked against all known hits in 11 blocks: no known hit lies outside its mask. Example 700 221000 lists 70 PIDs, 701 221000 lists 02, 10, 11, 1A.
