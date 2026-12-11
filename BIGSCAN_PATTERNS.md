@@ -20,3 +20,7 @@ C. Order by block family: scan blocks 01, 10-16, 1B, 1C, 1F, 20, 28-2B on each l
 D. Seed from other modules: for a new module, read first the exact PIDs that hit on 790, 791, 7B0 and 7C0 (about 140 reads).
 
 Not confirmed: whether modules not yet read support service 22 at all; whether hits exist outside the blocks above (no module has had a full scan beyond block 2B).
+
+## Applied (2026-12-11)
+Support test (1 read per untested module, session 941AED43): 7F 22 11 (service unsupported) from 7A1, 7B3, 7C4, 7D0 and 750/2A; 7F 22 10 from 780; NO DATA from 705, 724, 726, 741, 793, 7A2, 7A3, 7E0 and 750 addresses 0F, 40, 41, 42, 6D, 79, 7A, 7C, AD, B8, C7, E9. Dropped all of them (NO DATA = no reply; that it means "absent or silent to service 22" is inference). 750/2A answers service 21 reads, but those are not part of this list.
+New list in `bigscan_batches_v2/` (batches 20 to 91, 28,622 reads, was 97,519): modules 700, 701, 790, 791, 7B0, 7C0 only; full blocks 01, 10-16, 1B, 1C, 1F, 20, 28-2B; other blocks probed at low bytes 00 01 02 03 05 0E 21 FE. Old `bigscan_batches/` unchanged.
