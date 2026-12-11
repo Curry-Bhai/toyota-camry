@@ -24,3 +24,12 @@ Not confirmed: whether modules not yet read support service 22 at all; whether h
 ## Applied (2026-12-11)
 Support test (1 read per untested module, session 941AED43): 7F 22 11 (service unsupported) from 7A1, 7B3, 7C4, 7D0 and 750/2A; 7F 22 10 from 780; NO DATA from 705, 724, 726, 741, 793, 7A2, 7A3, 7E0 and 750 addresses 0F, 40, 41, 42, 6D, 79, 7A, 7C, AD, B8, C7, E9. Dropped all of them (NO DATA = no reply; that it means "absent or silent to service 22" is inference). 750/2A answers service 21 reads, but those are not part of this list.
 New list in `bigscan_batches_v2/` (batches 20 to 91, 28,622 reads, was 97,519): modules 700, 701, 790, 791, 7B0, 7C0 only; full blocks 01, 10-16, 1B, 1C, 1F, 20, 28-2B; other blocks probed at low bytes 00 01 02 03 05 0E 21 FE. Old `bigscan_batches/` unchanged.
+
+## v3 reduction (offline, 2026-12-11, car off, nothing sent)
+Evidence (batches 1-20, 6 modules): 36 module-blocks have hits. 63 blocks were only probed (<=12 reads): 8 had a hit (700 1C, 700 20, 701 10, 701 1C, 701 1F, 701 2A, 790 20, 791 12), 55 had none. Every hit block is between 01 and 2B. No block from 2C to FF has been read on any module, so "no hits above 2B" is NOT confirmed, only untested.
+Runnable list (9,380 ids in the signalset) split into:
+- A: 448 reads in blocks that already have a hit
+- B: 1,301 probe reads in blocks 00-2B with no hit yet
+- Sentinel: 1,272 probe reads (low bytes 01, 02, 05) in blocks 2C-FF on 700 and 790 only
+- Held back: 6,359 reads in blocks 2C-FF on the other modules and the other low bytes. Run them only if the sentinel finds a hit above 2B; if it finds none, drop them.
+v3 batches 21-28 (3,021 reads) are in `bigscan_batches_v3/`; held-back ids in `held_back_until_sentinel.txt`. Still not in the signalset: 18,842 ids (needs_new_ids.txt), which include the full expansion of live blocks like 791 12.
