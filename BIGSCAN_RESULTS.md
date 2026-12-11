@@ -157,3 +157,10 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
   - 700 221C21 (multi-frame, length 11): 8 data bytes: 00 00 00 00 02 F3 03 0C
   - 700 222003 (single frame): 1 data byte(s): 0A
   - 700 222005 (single frame): 1 data byte(s): 00
+
+## v2 list (reduced; bigscan_batches_v2/) - batch 20 (700 222903-222A43, 701 22100x-222B, 790 2211-221641, 791 2211-221641), session 941AED43
+400/400 logged, 376 rejected, 0 NO DATA, 24 answered:
+- 701: 221002 (`2C3C`... 1 data byte pair), 221011 (multi-frame), 221C20 (multi-frame), 221C42 (multi-frame), 221F01, 221F05, 221F11, 221F21, 221F41, 221F42, 222A01 (multi-frame)
+- 790: 222001 (`C0`), 222002 (`80`)
+- 791: 221201 (multi-frame), 221202, 221203, 221205, 22120E, 221211, 221220, 221221, 221227, 221241, 221242
+Note: 791 block 12 answers 10 of 12 probes, so expand it fully (it is in the full-block list). No units or meanings confirmed.
