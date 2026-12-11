@@ -113,3 +113,6 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 
 ## Run 2 batch 11 (791 2220CD-2220FF, 7B0 220101-221095), new log session F4A0789D, car on
 - 400 of 400 logged: 388 rejected `7F 22 31`, 0 NO DATA, 12 answered (unscaled): 7B0 220101, 7B0 220105, 7B0 221001, 7B0 221013, 7B0 221017, 7B0 221019, 7B0 22101B, 7B0 22101D, 7B0 22101F, 7B0 221028, 7B0 221030, 7B0 221031. 7B0 replies come from 7B8. 7B0 220101 is multi-frame; 7B0 220105 is multi-frame and its bytes decode as ASCII `8954106500` (reads like a Toyota part number; which module 7B0 is has not been confirmed).
+
+## Batch 12 (7B0 221096-2210FF, 7B0 222800-2228FF, 7C0 220101-22012B; session F4A0789D)
+400 of 400 logged, 396 rejected, 0 NO DATA, 4 answered: 7B0 222800 (multi-frame), 7B0 222802, 7C0 220101 (multi-frame), 7C0 220105 (multi-frame). 7B0 replies come from 7B8, 7C0 replies from 7C8. No meaning, unit or scale confirmed.
