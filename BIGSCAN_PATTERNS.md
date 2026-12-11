@@ -8,7 +8,7 @@ Source: BIGSCAN_RESULTS.md, batches 1 to 19 (about 7,600 reads, 6 modules: 700, 
 - Rejected reads all return `7F 22 31` (out of range); the module is alive.
 
 ## What the hits have in common
-1. Hits sit in a few blocks only. Blocks with any hit: 01, 10, 11, 12, 13, 14, 15, 16, 1B, 1C, 1F, 20, 28, 29, 2A, 2B (30 module-blocks in total). Block 01 answers on all 6 modules (0101 and 0105 on every one that was read); block 10 on 5 of 6; block 28 on 3 (low bytes 00/01/02 on 7B0, 700, 7C0).
+1. Hits sit in a few blocks only. Blocks with any hit: 01, 10, 11, 12, 13, 14, 15, 16, 1B, 1C, 1F, 20, 28, 29, 2A, 2B (30 module-blocks in total). Block 01 answers on all 6 modules (low byte 01 on every one; 00, 02, 03, 05, 07 on some); block 10 on 5 of 6 (not 701); block 28 on 3 (700: 00, 28; 7B0: 00, 02; 7C0: 00, 01, 02, 22).
 2. Inside a block, hits cluster at low bytes. Low bytes by number of hit blocks containing them: 01 (14 of 30), 00 (13), 02 (8), 05 (8), 03 (6), 21 (5), 07, 04, FE (4 each).
 3. Hits come in runs aligned to 16/32: 790 block 12 answers 03-0A, 20-2F, 60-6B, 90-93; 790 block 10 answers 00-07, 13-17. The same low bytes repeat across modules (7B0 and 790 both answer 2210 13, 17, 19, 1D; 790 and 791 both answer 2210 00-07 ish).
 4. Probe check: the 12-read probe would have caught 20 of the 30 hit blocks. It misses blocks whose hits are `00` or `FE` (700 28 and 2B, 790 13, 791 20, 7C0 2A). Probe bytes 41 and 43 never hit; 11, 20 and 42 each hit once. Only 30 hit blocks in 6 modules, so these rates are rough.
