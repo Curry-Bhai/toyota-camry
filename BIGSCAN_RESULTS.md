@@ -125,3 +125,7 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 
 ## Batch 15 (7C0 22125F-2214F1; session 0EB9492D, new session after the car restarted)
 400 of 400 logged, 399 rejected, 0 NO DATA, 1 answered: 7C0 221401 (single frame, 7C8 05 62 14 01 60 00, 2 data bytes). No meaning, unit or scale confirmed.
+
+## Batch 16 (7C0 2214F2-222088; session 0EB9492D)
+- 400 of 400 logged, 399 rejected (7F22xx), 0 NO DATA, 1 answered.
+- Answered: 7C0 222021 -> `7C8 05 62 20 21 00 00` (single frame, 2 data bytes: 00 00). Meaning not confirmed.
