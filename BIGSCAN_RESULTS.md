@@ -119,3 +119,6 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 
 ## Batch 13 (7C0 22012C-2210C7; session F4A0789D)
 400 of 400 logged, 397 rejected, 0 NO DATA, 3 answered: 7C0 2210A1 (multi-frame), 2210A2 (multi-frame), 2210A5 (multi-frame). Replies come from 7C8. No meaning, unit or scale confirmed.
+
+## Batch 14 (7C0 2210C8-22125E; session F4A0789D)
+400 of 400 logged, 400 rejected, 0 NO DATA, 0 answered.
