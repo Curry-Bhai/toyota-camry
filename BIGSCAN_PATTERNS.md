@@ -1,0 +1,22 @@
+# BIGSCAN: what the hits have in common, and how to shrink the remaining list
+
+Source: BIGSCAN_RESULTS.md, batches 1 to 19 (about 7,600 reads, 6 modules: 700, 701, 790, 791, 7B0, 7C0). All numbers are from the scan logs. Meanings of the hits are NOT confirmed.
+
+## How the list was built (the method)
+- Tier 1: whole blocks (256 reads each) chosen up front. Blocks `22 01`, `10`, `11`, `15`, `16`, `1B`, `1F`, `28`, `2B` on 700; `01`, `10`, `12`, `13`, `20`, `28` and others on the other modules.
+- Tier 2 (everything still left, batches 19 to 263): a 12-read probe per block, low bytes `03 02 01 41 11 21 43 20 42 27 05 0E`. The idea was: if a probe answers, expand the block.
+- Rejected reads all return `7F 22 31` (out of range); the module is alive.
+
+## What the hits have in common
+1. Hits sit in a few blocks only. Blocks with any hit: 01, 10, 11, 12, 13, 14, 15, 16, 1B, 1C, 1F, 20, 28, 29, 2A, 2B (30 module-blocks in total). Block 01 answers on all 6 modules (0101 and 0105 on every one that was read); block 10 on 5 of 6; block 28 on 3 (low bytes 00/01/02 on 7B0, 700, 7C0).
+2. Inside a block, hits cluster at low bytes. Low bytes by number of hit blocks containing them: 01 (14 of 30), 00 (13), 02 (8), 05 (8), 03 (6), 21 (5), 07, 04, FE (4 each).
+3. Hits come in runs aligned to 16/32: 790 block 12 answers 03-0A, 20-2F, 60-6B, 90-93; 790 block 10 answers 00-07, 13-17. The same low bytes repeat across modules (7B0 and 790 both answer 2210 13, 17, 19, 1D; 790 and 791 both answer 2210 00-07 ish).
+4. Probe check: the 12-read probe would have caught 20 of the 30 hit blocks. It misses blocks whose hits are `00` or `FE` (700 28 and 2B, 790 13, 791 20, 7C0 2A). Probe bytes 41 and 43 never hit; 11, 20 and 42 each hit once. Only 30 hit blocks in 6 modules, so these rates are rough.
+
+## Where the list can come down
+A. Module support test (about 20 reads): service 22 on 7C4 and 750/2A already answered `7F 22 11` (service not supported) in Pelican's own reads (22F197). Those two are 6,139 reads that cannot hit. Other modules (705, 724, 726, 741, 780, 793, 7A1, 7A2, 7A3, 7B3, 7D0, 7E0 and the other 12 extended addresses of 750) have never been sent a service 22 read. One read each would show `7F 22 11` or NO DATA (drop it) or `7F 22 31` / data (keep it). The 13 extended addresses of 750 are 39,897 reads and 7C4 is 3,069: up to 42,966 of 97,519 (44%), but only the 6,139 above are confirmed today.
+B. Swap the probe bytes: drop 41, 43, 11, 20, 42, 27 (they gave 0 or 1 block each) and add 00 and FE. Probe becomes 03 02 01 21 05 0E + 00 FE = 8 reads per block instead of 12.
+C. Order by block family: scan blocks 01, 10-16, 1B, 1C, 1F, 20, 28-2B on each live module first; the other blocks only get probes.
+D. Seed from other modules: for a new module, read first the exact PIDs that hit on 790, 791, 7B0 and 7C0 (about 140 reads).
+
+Not confirmed: whether modules not yet read support service 22 at all; whether hits exist outside the blocks above (no module has had a full scan beyond block 2B).
