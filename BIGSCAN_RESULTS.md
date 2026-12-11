@@ -146,3 +146,14 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
   - 7C0 222942 -> `07 62 29 42 0E 00 00 00` (4 data bytes: 0E 00 00 00)
   - 7C0 222952 -> `07 62 29 52 0A 00 60 00` (4 data bytes: 0A 00 60 00)
   - 7C0 222A00 (multi-frame, length 0x23): `10 23 62 2A 00 80 00 00 / 21 00 C0 00 00 00 00 00 / 22.. 23.. 24.. 25..` (rest zeros in the log)
+
+## Batch 19 (7C0 222ABB-222AFF, then 700 220001-222303; session 0EB9492D)
+- 400 of 400 logged, 393 rejected (7F22xx), 0 NO DATA, 7 answered (all 700; none from 7C0). Meaning not confirmed for any.
+- Answered (data bytes after the `62 hi lo` header):
+  - 700 221C01 (multi-frame, length 11): 8 data bytes: 00 25 01 2A 03 FE 03 0C
+  - 700 221C02 (multi-frame, length 31): 28 data bytes: 00 FD 00 43 00 B1 00 43 00 20 00 43 00 F5 00 43 01 5A 00 43 01 06 00 43 01 13 00 43
+  - 700 221C05 (multi-frame, length 15): 12 data bytes: 00 F8 00 7D 00 D4 00 68 00 D1 00 68
+  - 700 221C0E (multi-frame, length 11): 8 data bytes: 04 E8 03 0C 00 00 00 00
+  - 700 221C21 (multi-frame, length 11): 8 data bytes: 00 00 00 00 02 F3 03 0C
+  - 700 222003 (single frame): 1 data byte(s): 0A
+  - 700 222005 (single frame): 1 data byte(s): 00
