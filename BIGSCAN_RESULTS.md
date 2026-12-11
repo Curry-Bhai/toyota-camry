@@ -129,3 +129,13 @@ Service 22 tiers (7,936 tier 1 + about 98,000 tier 2 reads) not started.
 ## Batch 16 (7C0 2214F2-222088; session 0EB9492D)
 - 400 of 400 logged, 399 rejected (7F22xx), 0 NO DATA, 1 answered.
 - Answered: 7C0 222021 -> `7C8 05 62 20 21 00 00` (single frame, 2 data bytes: 00 00). Meaning not confirmed.
+
+## Batch 17 (7C0 222089-222924; session 0EB9492D)
+- 400 of 400 logged, 394 rejected (7F22xx), 0 NO DATA, 6 answered.
+- Answered (raw, meaning not confirmed):
+  - 7C0 222800 (multi-frame, length 0x23): `10 23 62 28 00 E8 00 00 / 21 00 FA 00 80 00 00 00 / 22.. 23.. 24.. 25..` (rest zeros in the log)
+  - 7C0 222801 -> `07 62 28 01 FF 00 E0 00` (4 data bytes: FF 00 E0 00)
+  - 7C0 222802 -> `07 62 28 02 FF 00 E0 00` (4 data bytes: FF 00 E0 00)
+  - 7C0 222822 -> `07 62 28 22 00 00 20 00` (4 data bytes: 00 00 20 00)
+  - 7C0 222900 (multi-frame, length 0x23): `10 23 62 29 00 80 00 C0 / 21 00 80 00 00 00 C0 00 / 22 C0 00 ...` (rest zeros)
+  - 7C0 222921 -> `07 62 29 21 00 00 20 00` (4 data bytes: 00 00 20 00)
