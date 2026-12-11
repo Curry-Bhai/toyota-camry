@@ -33,3 +33,13 @@ Runnable list (9,380 ids in the signalset) split into:
 - Sentinel: 1,272 probe reads (low bytes 01, 02, 05) in blocks 2C-FF on 700 and 790 only
 - Held back: 6,359 reads in blocks 2C-FF on the other modules and the other low bytes. Run them only if the sentinel finds a hit above 2B; if it finds none, drop them.
 v3 batches 21-28 (3,021 reads) are in `bigscan_batches_v3/`; held-back ids in `held_back_until_sentinel.txt`. Still not in the signalset: 18,842 ids (needs_new_ids.txt), which include the full expansion of live blocks like 791 12.
+
+## v4 reduction (rule-based, car off, nothing sent)
+Rules, each from the data above:
+1. Only blocks that hit on at least one module (01, 10-16, 1B, 1C, 1F, 20, 28-2B) are read further. 55 probed blocks outside this set had 0 hits.
+2. Priority 1 (632 reads): low bytes that hit on a sibling module in the same block (same block layout across modules: 7B0/790/791 share 2210, 2201, 2228).
+3. Priority 2 (155): +/-3 around the module's own hits (hits come in aligned runs).
+4. Priority 3 (330): 10 probe low bytes (00-07, 21, FE) in hit blocks the module has barely read.
+5. Priority 4 (882): finish blocks whose hit density is 25% or more (791 12, 701 1F, ...).
+6. Sentinel (636): 790 blocks 2C-FF, low bytes 01, 02, 05. If it finds nothing, blocks above 2B are dropped for good.
+Total 2,635 reads in `bigscan_batches_v4/` (batches 21-27), down from 97,519. 1,442 of them were not in the signalset; they were added to `signalsets/v3/default.json` (115,588 ids now).
