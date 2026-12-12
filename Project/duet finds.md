@@ -413,11 +413,11 @@ Source of the commands: 70 OBDb Toyota, Lexus and Scion signalsets (https://gith
 
 ## Which country is best for finding PIDs
 
-Short answer: it is close to a tie between Russian-speaking and English-speaking (mostly US) sites, and Russia is slightly ahead on PIDs that are new to this repo. Once drive2.ru could be read through Chrome, Russian pages gave about as many readable PIDs as English ones. For the Camry itself, both only repeat 21D9 and 2182, which Main already has. 4PDA could not be read: it rate-limited my browser and Chrome too (HTTP 429).
+Short answer: it is close to a tie between Russian-speaking and English-speaking (mostly US) sites, and Russia is slightly ahead on PIDs that are new to this repo. Once drive2.ru could be read through Chrome, Russian pages gave about as many readable PIDs as English ones. For the Camry itself, both only repeat 21D9 and 2182, which Main already has. 4PDA could not be read: it rate-limited my browser and Chrome too (HTTP 429), and I was not allowed to open it again.
 
 | Language | Pages found | Pages read | Pages with PIDs in the text | PIDs readable | New to this repo | Camry pages | Notes |
 |---|---|---|---|---|---|---|---|
-| Russian (Russia, Ukraine, Belarus, Kazakhstan) | 201 | 30 | 7 | about 92 | 14 | 19 | drive2 FJ Cruiser write-up (about 45 PIDs, 6 ECU headers), Toyota Vista csv (42 lines); most other lists are attachments; drive2 shows only 3 comments per post without sign-in |
+| Russian (Russia, Ukraine, Belarus, Kazakhstan) | 202 | 36 | 10 | about 97 | 14 | 19 | drive2 FJ Cruiser write-up (about 45 PIDs, 6 ECU headers), Toyota Vista csv (42 lines); most other lists are attachments; drive2 shows only 3 comments per post without sign-in |
 | English (US, UK, India) | 80 (32 on GitHub) | 45 | 8 | about 83 | 3 | 17 | priuschat Prius list (62), gr-zoo GR Yaris (13), Camry trans temp on torque-bhp; OBDb itself is US |
 | Japanese | 7 | 5 | 0 | 0 in text | 0 | 0 | minkara posts show codes only in screenshots |
 | Spanish (Spain, Argentina) | 5 | 1 | 1 | 3 | 0 | 0 | foro.toyobaru.es GT86, codes already in Main |
@@ -532,7 +532,7 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://solaris-club.net/forum/showthread.php?p=1145869&styleid=5 | Russian | Hyundai Solaris ELM327/OBD2 (21+ pages) | not checked | No, title from search |
 | https://solaris-club.net/forum/showthread.php?t=30883&page=2 | Russian | Hyundai Solaris AT Tool (ELM327) | not checked | No, title from search |
 | https://sorento.kia-club.ru/forum/viewtopic.php?f=87&t=26608 | Russian | Kia Sorento ELM327 thread with PIDs | Not checked | No \| |
-| https://torque-pro.ru/pidy-dlja-torque/ | Russian | many makes | not checked | No, the site refused my fetch |
+| https://torque-pro.ru/pidy-dlja-torque/ | Russian | many makes | not checked | Yes, in Chrome; one download archive, no codes in text |
 | https://toyota-org.ru/threads/skazhite-pozhalujsta-cherez-kakoe-prilozhenie-mozhno-smotret-temperaturu-masla-variatora-mozhet-kto-to-polzuetsja.61150/ | Russian | Toyota CVT oil temp app | not checked | No, title from search |
 | https://toyotacamry.ru/showthread.php?t=13692&page=6 | Russian | Camry ELM327 uses | not checked | No, the site refused my fetch |
 | https://toyotacamry.ru/showthread.php?t=18696 | Russian | Camry AT temperature check | not checked | No, the site refused my fetch |
@@ -553,7 +553,7 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://www.drive2.ru/b/2182035/ | Russian | How to add your car's PID codes to Torque | Not checked | Yes, in Chrome; file catalog, no codes in text |
 | https://www.drive2.ru/b/519536287628133020/ | Russian | Renault Duster | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/b/520948060558196747/ | Russian | Car Scanner review | n/a | No, drive2 blocks my browser (403) |
-| https://www.drive2.ru/b/565673994552869056/ | Russian | RAV4 2013+ | not checked | No, drive2 blocks my browser (403) |
+| https://www.drive2.ru/b/565673994552869056/ | Russian | RAV4 2013+ | not checked | Yes, in Chrome; 1 PID in text |
 | https://www.drive2.ru/c/452146395328020920/ | Russian | Skoda Octavia AT oil temp | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/l/461482073681559837/ | Russian | Citroen C5 2G | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/l/466413658210042215/ | Russian | VW Tiguan 2016 | not checked | No, drive2 blocks my browser (403) |
@@ -579,16 +579,17 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://www.drive2.ru/l/572709494581102099/ | Russian | Camry XV40 3.5 ATF temp | not checked | Yes, in Chrome; 0 PIDs in text |
 | https://www.drive2.ru/l/572926648127594083/ | Russian | Camry XV70 2019 2.5: asks Torque formula for ATF temp | Not checked | Yes, in Chrome; 0 PIDs in text |
 | https://www.drive2.ru/l/575324408109858962/ | Russian | Extra PIDs for CarScanner/Torque, Opel Zafira Tourer | Not checked | No, 403 \| |
+| https://www.drive2.ru/l/584369815393682622/ | Russian | RAV4 5G 2020 2.5: Car Scanner vs Carista on Toyota | none | Yes, in Chrome; 0 PIDs in text |
 | https://www.drive2.ru/l/584442658039023504/ | Russian | Camry XV50 | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/l/587992431329304306/ | Russian | Geely Emgrand X7 2.4 | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/l/588391554050176193/ | Russian | Corolla E210 1.6 CVT temp | not checked | Yes, in Chrome; 0 PIDs in text |
 | https://www.drive2.ru/l/589172757061698419/ | Russian | Lada Vesta | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/l/601221755234693678/ | Russian | Toyota Mark II 100 Car Scanner OBD2 | not checked | No, drive2 blocks my browser (403) |
-| https://www.drive2.ru/l/637890193143115582/ | Russian | Prado 120 4.0 | not checked | No, drive2 blocks my browser (403) |
+| https://www.drive2.ru/l/637890193143115582/ | Russian | Prado 120 4.0 | not checked | Yes, in Chrome; 2 PIDs in text |
 | https://www.drive2.ru/l/641921552526361103/ | Russian | Camry XV70 tire pressure sensors | Not checked | No, 403 \| |
 | https://www.drive2.ru/l/643984511217985015/ | Russian | Camry XV70 2021 | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/l/645483970200353919/ | Russian | Camry XV70: hidden functions via ELM327 | Not checked | Yes, in Chrome; 0 PIDs in text |
-| https://www.drive2.ru/l/650828971100879727/ | Russian | Land Cruiser Prado 150 ATF | not checked | No, drive2 blocks my browser (403) |
+| https://www.drive2.ru/l/650828971100879727/ | Russian | Land Cruiser Prado 150 ATF | not checked | Yes, in Chrome; 2 PIDs in text |
 | https://www.drive2.ru/l/657360070169866211/ | Russian | Camry XV70 2021: first research with Car Scanner and ELM327 | Not checked | Yes, in Chrome; 0 PIDs in text |
 | https://www.drive2.ru/l/663443393128452219/ | Russian | Chery Tiggo 7 Pro CVT | not checked | No, drive2 blocks my browser (403) |
 | https://www.drive2.ru/l/670194119645085634/ | Russian | Camry Hybrid XV70 2023 | Not checked | No, 403 \| |
