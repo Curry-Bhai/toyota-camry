@@ -185,3 +185,21 @@ Maps also show blocks above 2B exist: 700 and 701 have blocks 1A/1B/1C/1F/23 and
 Batch 27 (mask-driven read of listed PIDs not yet read and not already named signals, 167 reads, session 95828349): 156 answered, 11 rejected, 0 NO DATA, 167/167 logged. Rejected: 701 222303, 7B0 22F301, 7C0 220201, 7C0 220202, 7C0 220203, 7C0 220402, 7C0 220403, 7C0 220501, 7C0 220502, 7C0 220503, 7C0 220504.
 
 Caveat: the maps are the module's own list, so a PID listed but rejected is conditional (e.g. needs a session or a driving state); a PID not listed has never answered. Ids that were already named signals in the signalset (160) were skipped, not re-read. Units and meanings for the new PIDs are not confirmed.
+
+## Decode of the 156 answered masked PIDs (2026-12-12, car running, read-only)
+Only 2 polls per id, so "varies" means it changed between two reads; scales below are inferences unless marked confirmed.
+
+**Confirmed by arithmetic (701 22 1F xx = copy of standard Mode 01 PID xx):**
+04 load 0x3B->0x6A = 23.1->41.6% (A*100/255); 0C RPM 0x09C7->0x15CD = 625->1395 rpm (/4); 0D speed 0->29 km/h; 1F run time 134->189 s; 31 distance since codes cleared 14409->14410 km; 4E time since codes cleared 22281->22282 min; 0F intake air 0x46 = 30 C; 46 ambient 0x46 = 30 C; 1C OBD standard = 1; 30 warm-ups = 255 (0xFF, capped); 4D MIL-on time = 0. 65 = 0202 (not decoded). All of these share one decode: same formulas as the standard PIDs.
+
+**Identification strings (22F181 = part number, ASCII):** 700 = 89663-06R30 (engine ECU), 701 = 89665-06A10, 7B0 = F1526-06370, 7C0 = 83800-XD211 / XP4213 / XP4312 (cluster-style part numbers, three entries). 22F186 on every module = 01 (active diagnostic session).
+
+**Placeholder values (61 PIDs):** 790/791 reads of 2202xx, 2212xx, 2228xx return 0x8000 (looks like "not available", constant). 8 PIDs (700 221AFE, 2223FC/FD/FF; 701 22101A, 2223FC/FD) return 00. Not useful as signals.
+
+**Likely 0.01 V voltages (unconfirmed):** 700 block 1C and 701 221C1A-1F/2B are lists of 16-bit values around 0x04C0-0x0629 (12.1-15.7 if x0.01) with a repeated 0x030D / 0x0309 (7.81 / 7.77) and 0x0043 tag. 700 221C0B changed 0x0565->0x0566 (13.81->13.82), while the known 12V reading 221002 was 13.69-13.72 V in the same minutes. Close but NOT matching, so unit and meaning are unconfirmed.
+
+**Counter tables (unconfirmed):** 701 221BAE-221BE1 are 59-byte tables of 4-byte little-endian numbers (e.g. 0x000C87->0x000C88 in 221BB6), changing slowly: look like usage/histogram counters. 701 221BE1 (129 bytes) has changing bytes. Meaning unknown.
+
+**Varying single values still undecoded:** 791 22120A 0x042C->0x137F (1068->4991), 701 221F0C-style mirrors handled above. 7B0 220210 and 701 221010 are short constant tables.
+
+Not done: units/scales for 700 block 1C/1B, 701 1BB-series, 791 22120A. These need a logged drive with a known reference (speed, RPM, battery voltage) to correlate.
