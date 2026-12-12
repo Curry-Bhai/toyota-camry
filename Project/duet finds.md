@@ -604,19 +604,34 @@ Source of the commands: 70 OBDb Toyota, Lexus and Scion signalsets (https://gith
 | https://ffclub.ru/topic/174591/jump_400 | Russian (Belarus) | Ford, all about ELM327 | not checked | No, title from search |
 | http://toyota-club.kz/forum/index.php?showtopic=14796 | Russian (Kazakhstan) | Camry 30/40 automatic transmission | not checked | No, fetch refused |
 | http://toyota-club.kz/forum/lofiversion/index.php/t15444.html | Russian (Kazakhstan) | Toyota OBD/Torque | not checked | No, not fetched |
+| https://forum.geely-club.com.ua/viewtopic.php?f=23&t=7539&start=500 | Russian (Ukraine) | Geely/Emgrand trip computer on ELM327, 500+ posts | not comparable | No, title from search \| |
+| https://github.com/MeganeClubUkraine/k9k_pids | Russian (Ukraine) | Renault K9K diesel Torque PIDs with Russian names, 199 PIDs in one file | not comparable | Yes, read file |
+| https://smartclub.org.ua/viewtopic.php?t=1539 | Russian (Ukraine) | ELM327 adapter, Smart cars | not comparable | No, title from search \| |
 | https://vagcom.com.ua/clauses/nabory-pid-dlya-prilozheniya-torque/ | Russian (Ukraine) | PID sets for Torque | not checked | No, title from search |
 | https://github.com/Siogun0/CarScannerToTorquePro | Russian/English | Converter from Car Scanner CSP to Torque csv | n/a | No |
+| https://github.com/shlyahten/CVT | Russian/English | Mitsubishi Lancer X CVT temperature monitor app | not comparable | Yes, README read \| |
 | https://www.carscanner.info/custompids/ | Russian/English | How to make Car Scanner custom PIDs | n/a | Yes |
 | https://carmasters.org/topic/1371-torque/page/2/ | Russian/Ukrainian | Torque thread, automotive masters forum | Not checked | No \| |
 | https://club.autohome.com.cn/bbs/thread/8147b5e091d2a759/42931554-1.html | Chinese | Toyota CAN bus incl. Camry | nothing comparable | Yes |
 | https://club.autohome.com.cn/bbs/thread/e48814e3132935d3/106797577-1.html | Chinese | Camry hybrid 2021 (XV70) gearbox oil temp | nothing comparable | Yes |
+| https://github.com/mival/carscanner-manual | Czech | Car Scanner manual and Škoda Octavia Torque csv files | not comparable | Yes, one file read (12 PIDs) \| |
+| https://www.c5club.cz/diskuze/diagnostika-software-navigace/2630206-adapter-elm327-torque-apod-applikace/ | Czech | Citroën C5 ELM327 and Torque apps | not comparable | No, title from search \| |
+| https://www.ford-focus.cz/forum/viewtopic.php?t=34725&start=900 | Czech | Ford Focus ELM327 + elmconfig, 60+ pages | not comparable | No, title from search \| |
+| https://www.honda-club.cz/forum/viewtopic.php?p=1213730 | Czech | Honda 1.6 i-DTEC DPF monitoring over ELM327 | not comparable | No, title from search \| |
+| http://www.meganeclub.nl/fora/index.php?topic=18002.0 | Dutch | Renault Megane oil temperature in ELM327/Torque | not comparable | No, title from search \| |
+| https://forum.lexusforum.nl/threads/oliedruk-en-olie-temperatuur-meter.179157/ | Dutch | Lexus oil pressure and oil temperature gauge | unknown | No, title from search \| |
 | https://github.com/NewspeedyNL/PidLane | Dutch | many makes incl. Toyota (from OBDb) | nothing beyond OBDb | Yes, partly |
+| https://toyotahybrideforum.nl/viewtopic.php?t=3135&start=135 | Dutch | OBDKey on Toyota hybrids, 10+ pages | unknown | No, title from search |
+| https://www.audiforum.nl/forum/techniek/vag-com/59043-android-applicatie-torque.html | Dutch | Audi Torque Android app | not comparable | No, title from search \| |
 | https://auto-diagnostics.info/tocom | English | ToCOM Toyota/Lexus/Scion diagnostic program | no addresses | Yes, read; names only |
+| https://clublexus.com/forums/es-6th-gen-2013-2018/992786-torque-app-settings-for-at-temperature.html | English | Lexus ES 7E1 2182 AT temp with formula | have | Yes, 1 PID in text \| |
 | https://community.autopi.io/t/hyundai-kona-ionic-ev/723 | English | Kona/Ioniq EV PIDs for AutoPi | n/a | No \| |
 | https://docs.google.com/spreadsheets/d/1Mmlb-SHATQBuTa_3tORdKQatSbvdIouEdMZcasXJghk | English | Prius ZVW30 custom PIDs for Torque | Not checked | Partly (only change log loaded) \| |
 | https://docs.google.com/spreadsheets/d/1XfML_Rco29MDkUfYrssnC9WVi1eSZK5ivH6upvF-cpE | English | Prius 2004-2009 | not checked | No, title from search \| |
 | https://euro.lexusownersclub.com/forums/index.php?/topic/40923-torque-pro-pids/ | English | Lexus (Europe) | not checked | No, title from search |
 | https://forum.hptuners.com/showthread.php?94196-knock-feedback-amp-KCLV | English | Toyota knock feedback / KCLV 7E0 21B2 | 7E0 21B2 already have | No \| |
+| https://forum.ih8mud.com/threads/100-series-and-lx470-pids-odb2-gauges.986326/page-2 | English | Land Cruiser 100 / LX470 21D9 trans temp | have 21D9 | Yes, 2 PIDs in text \| |
+| https://forum.ih8mud.com/threads/torque-pro-custom-pids-for-transmission-temps.1213468 | English | Torque Pro custom PIDs for transmission temps (Land Cruiser) | unknown | No, title from search \| |
 | https://github.com/JejuSoul/OBD-PIDs-for-HKMC-EVs | English | Hyundai/Kia EVs | n/a | No \| |
 | https://github.com/OBDb (all 70 Toyota, Lexus and Scion repos) | English | every Toyota, Lexus and Scion model OBDb has | 213 NEW, 75 meaning-new at scanned addresses, 29 new header, 50 in NOT_WORKING | Yes, downloaded and compared |
 | https://github.com/OBDb/Lexus-ES | English | Lexus ES (Camry platform) | 130 already have; 4 in your NOT_WORKING | Yes, compared \| |
@@ -645,6 +660,7 @@ Source of the commands: 70 OBDb Toyota, Lexus and Scion signalsets (https://gith
 | https://github.com/kutasg/Prius-gen1-torque-PIDs | English | Prius NHW11 | to check | No \| |
 | https://github.com/miskibin/obd2-dashboard/blob/main/docs/research-multibrand-extended-pids.md | English | many makes, Toyota section | 21 51, 21 82, 22 1002 and hybrid 1F5B/1F9A/10B2 rows come from OBDb; nothing new | Yes |
 | https://github.com/proatwork/toyota-1kd-ftv-obd2-pids | English | Prado J150 1KD-FTV/A750F, every value the ECUs expose | to check | No \| |
+| https://github.com/rogerneumann/autovakt | English | App with Toyota profiles incl. camry.json | have (standard mode 01 only) | Yes, camry.json read |
 | https://gmtnation.com/forums/threads/more-pids-for-torque-app.20176/ | English | GM trucks Torque PIDs (17+ pages) | n/a | No \| |
 | https://ls1tech.com/forums/pcm-diagnostics-tuning/1353121-list-pids-ls1-cars.html | English | GM LS1 PID list | n/a | No \| |
 | https://pelican.clutch.engineering/scanning/extended-pids/ | English | all OBDb makes | n/a | Yes |
@@ -665,6 +681,7 @@ Source of the commands: 70 OBDb Toyota, Lexus and Scion signalsets (https://gith
 | https://www.f150gen14.com/forum/threads/torque-pro-custom-pids.14061/ | English | F-150 Gen14 Torque PIDs | n/a | No \| |
 | https://www.f150lightningforum.com/forum/threads/f150-lightning-torque-app-and-pid-list.28216/ | English | F-150 Lightning PID list | n/a | No \| |
 | https://www.ford-trucks.com/forums/1322163-updated-torque-pids.html | English | Ford Super Duty Torque PIDs (15+ pages) | n/a | No \| |
+| https://www.gr-zoo.com/threads/pids-reverse-engineered-revisited.186/ | English | GR Yaris reverse-engineered PIDs on 700, 7C0, 7D0, 7B1 | 9 you have; 700 221F87 MAP, 221BE1, 221F07 are new meanings at an address you scanned; 7C0 221023 is in NOT_WORKING | Yes, 13 PIDs in text \| |
 | https://www.insideevsforum.com/community/threads/torque-pro-on-the-kona-overview-and-setup-for-interested-owners.6970/ | English | Hyundai Kona EV Torque PIDs | n/a | No \| |
 | https://www.lexusownersclub.co.uk/forum/topic/117898-obd2-pids/ | English | Lexus RX hybrid | 7E2 21C3 MG1 inverter temp: NEW to you (hybrid ECU) | Yes |
 | https://www.newhilux.net/forum/viewtopic.php?p=455737 | English | Hilux/Prado 1GD: 7E0 mode 21 ATF temp, gear, DPF, injector corrections | 7E0 2182/2185 already have; 213D/2138 meaning new (diesel) | No (cited by parhipov/OBDScanner) \| |
@@ -672,18 +689,62 @@ Source of the commands: 70 OBDb Toyota, Lexus and Scion signalsets (https://gith
 | https://www.priuschat.com/goto/post?id=2872762 | English | 2018 Camry LE Hybrid PIDs request; Lexus ES300h PID zip attached | Not checked (zip not readable) | Yes |
 | https://www.tacomaworld.com/threads/custom-pids-for-torque-pro-app.438689/ | English | Tacoma custom PIDs for Torque Pro (ATF temps 7E0 2182 etc.) | Not checked | No \| |
 | https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/ | English | Tacoma ATF temp PIDs; page 10 lists 221627 and 221628 on header 701 | 701 221627/221628 already have | Yes, page 10 \| |
+| https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/page-3 | English | Tacoma 701 221627 and 221628 transmission temps with formula | have | Yes, 2 PIDs in text \| |
 | https://www.toyotanation.com/threads/torque-pro-custom-pids.1645034/ | English | Torque Pro Custom PIDs (Toyota) | Not checked | No, site turned fetch away \| |
+| https://www.toyotanation.com/threads/transmission-temp-pid-for-torquepro.1716419/ | English | Transmission temp PID for Torque Pro | unknown | No, title from search \| |
+| https://n-cars.net/forums/threads/i-finally-found-the-oil-temperature-pid.8469/page-2 | English (Korean cars) | Hyundai N oil temperature PID | not comparable | No, title from search \| |
+| https://github.com/Zariweya/OBD-PIDs-for-HKMC-EVs | English/Korean | Hyundai/Kia EV PIDs | not comparable | No, from search \| |
 | https://github.com/spidero/obdruid | English/Polish | Toyota (40 OBDb repos merged) | nothing beyond OBDb (it is converted from OBDb) | Yes |
 | https://alflash.com.ua/OBDII/PIDs.pdf | English/Ukrainian site | Toyota/Lexus generic OBD items with Toyota names | none | Yes |
 | https://alflash.com.ua/RX/ScannerPID.pdf | English/Ukrainian site | Toyota Live Data by scan tool display | Not checked | No \| |
+| http://www.amperiste.fr/article/OBD-ELM327-torque-observer-Volt-Ampera | French | Chevrolet Volt/Opel Ampera PIDs in Torque | not comparable | No, title from search \| |
+| https://forum.hardware.fr/hfr/Discussions/Auto-Moto/interfaces-diagnostics-automobiles-sujet_100586_32.htm | French | OBD interfaces and software, ELM327, 30+ pages | unknown | No, title from search \| |
+| https://opel-mokka.forumpro.fr/t1875-tuto-1-6-cdti-surveiller-l-etat-de-son-fap-avec-torque-pro | French | Opel Mokka 1.6 CDTi DPF in Torque Pro | not comparable | No, title from search \| |
+| https://www.208gti.fr/archive/index.php/t-6050.html | French | Torque Pro on Peugeot 208 GTi | not comparable | No, title from search \| |
 | http://www.priusfreunde.de/portal/index.php?Itemid=117&catid=13&func=view&id=173950&option=com_kunena | German | Prius, Auris/Yaris hybrid | not checked | No, the site's robots rules block my fetch |
+| https://amaroker.de/forum/thread/4581-obd-torque-pro-tipps-und-tricks/ | German | VW Amarok Torque tips | not comparable | Yes, 0 PIDs in text \| |
+| https://forum.gps-laptimer.de/viewtopic.php?t=1364 | German | Oil temp PID for GT86/FR-S/BRZ | unknown | No, title from search \| |
+| https://peugeottalk.de/index.php?thread%2F4887-suche-torque-pro-pid-liste= | German | Request for a Torque PID list, Peugeot 308 II | not comparable | No, title from search \| |
 | https://www.goingelectric.de/forum/viewtopic.php?p=1771702 | German | Hyundai/Kia EV PIDs (German EV forum) | n/a | No \| |
+| https://www.mondeomk3.de/index.php/Thread/15858-Anleitung-DPF-Temperatur-und-Differenzdruck-in-Torque-einstellen/ | German | Ford Mondeo DPF temperature and pressure in Torque | not comparable | No, title from search \| |
 | https://www.motor-talk.de/forum/interessanter-ansatz-obd-mit-smartphone-app-torque-t3061967.html?page=17 | German | mixed makes, Torque app | not checked | No |
+| https://www.motor-talk.de/forum/torque-pro-pid-editor-t4797004.html?page=3 | German | Torque Pro PID editor, many cars | unknown | No; motor-talk's robots rules block my fetch |
+| https://www.motor-talk.de/forum/zusaetzliche-messwerte-ueber-obd-auslesen-pid-torque-app-golf-vi-t4687506.html | German | Extra OBD values with Torque, Golf VI | not comparable | No; robots rules block my fetch \| |
+| https://www.priusfreunde.de/portal/index.php?option=com_kunena&Itemid=117&func=view&catid=80&id=252328 | German | Which Torque values make sense (Prius) | unknown | No; robots rules block priusfreunde.de \| |
 | https://www.priusfreunde.de/portal/index.php?option=com_kunena&Itemid=117&func=view&catid=80&id=642945 | German | Toyota hybrids, maker-specific diagnosis | not checked | No, robots rules block my fetch |
 | https://github.com/SenseiIssei/Caruspex | German/English | Toyota and Lexus about 2016+ (opendbc, passive CAN listening) | different kind: broadcast CAN messages, not request PIDs | Yes, partly |
+| http://mondeo.hu/index.php?topic=61.3850 | Hungarian | Ford Mondeo diagnostics, very long thread | not comparable | No, title from search \| |
+| https://forum.toyotaclub.hu/index.php?topic=1292.45 | Hungarian | Torque real-time engine data over ELM327 (Toyota) | unknown | No, title from search |
+| https://forum.toyotaclub.hu/index.php?topic=185.120 | Hungarian | Toyota diagnostic tool (OBD) | unknown | No, title from search \| |
+| https://logout.hu/tema/re_autodiagnosztika_a_gyakorlatban/hsz_301-350.html | Hungarian | Car diagnostics in practice | unknown | No, title from search \| |
+| https://forum.clubalfa.it/threads/elm327-diagnosi-fai-da-te-e-accenni-e-spiegazione.81448/page-46 | Italian | Alfa ELM327 DIY diagnostics, 46+ pages | not comparable | No, title from search \| |
+| https://www.toyotaclubitalia.it/threads/obd2-torque.49604/ | Italian | OBD2 + Torque, Toyota diesel DPF | not comparable | Yes, 0 PIDs in text \| |
+| https://www.toyotaclubitalia.it/threads/pid-chiusura-centralizzata.80783/ | Italian | PID for central locking (Toyota) | unknown | No, title from search \| |
+| https://minkara.carview.co.jp/summary/13262/61356/ | Japanese | Torque Pro PID explanations part 2 | unknown | No, title from search \| |
+| https://minkara.carview.co.jp/userid/1437359/car/1370504/2440223/note.aspx | Japanese | Toyota 86 oil temp with Torque | not comparable | Yes, codes only in screenshots \| |
+| https://minkara.carview.co.jp/userid/1505826/car/1107290/2009991/note.aspx | Japanese | Toyota Aqua Torque setup: SOC and battery current | not comparable | Yes, 0 full PIDs; author says the data came from an overseas fan site and won't publish it \| |
 | https://minkara.carview.co.jp/userid/221146/car/1774199/3550341/note.aspx | Japanese | Torque Pro multimeter, Toyota 86 ZN6 | Not checked | No \| |
+| https://minkara.carview.co.jp/userid/2485848/car/2021941/3747677/note.aspx | Japanese | Toyota Aqua outside temp and fuel level | not comparable | Yes, codes only in screenshots \| |
 | https://minkara.carview.co.jp/userid/2518503/blog/42244499/ | Japanese | Subaru Levorg | n/a | Yes |
 | https://minkara.carview.co.jp/userid/3193088/blog/44917604/ | Japanese | Torque Pro PID explanations (Mazda CX-5 diesel) | n/a (no codes) | Yes \| |
+| https://cafe.daum.net/_c21_/home?grpid=v5ZP | Korean | Korean car cafe from a Torque PID search | unknown | No, title from search |
+| https://forum.toyotaklub.org.pl/index.php?topic=17739.0 | Polish | Toyota automatic gearbox oil level and shifting | unknown | No, title from search |
+| https://tlc.org.pl/viewtopic.php?t=20133 | Polish | Land Cruiser A/T oil temperature | unknown | No; site returned an error |
 | https://www.elektroda.pl/rtvforum/topic2560791.html | Polish | OBD2 live data terminology | not a PID list | No |
+| https://www.elektroda.pl/rtvforum/topic3094663.html | Polish | ELM327 / Torque PID topic | unknown | No, title from search |
+| https://citroenclube.com.br/forum/viewtopic.php?t=2840&start=15 | Portuguese (Brazil) | OBD-II on Citroën | not comparable | No, title from search \| |
+| https://github.com/HerculesSP/obd-br | Portuguese (Brazil) | Brazilian OBD tool with example PIDs | not comparable | Yes, example file has 4 rows \| |
+| https://www.4x4brasil.com.br/forum/toyota/161211-scanner-digital-elm327-numa-sw4-97-funciona.html | Portuguese (Brazil) | ELM327 on a 1997 Toyota SW4 | not comparable | No, title from search \| |
+| https://github.com/gdincu/DaciaLodgy-K9K-OBD2-PIDs | Romanian | Dacia Lodgy K9K PIDs | not comparable | Yes, read file |
+| https://github.com/gdincu/HyundaiElantraCN7_OBD2_PIDs | Romanian | Hyundai Elantra CN7 PIDs | not comparable | Yes, file downloaded (152 lines) \| |
+| https://foro.toyobaru.es/index.php?topic=957.0 | Spanish | GT86 oil temperature: 7E0 2101 A-40, 7C0 2129 A/2 fuel level | 7E0 2101 not in Main | Yes, 3 PIDs in text |
 | https://forocoches.com/foro/showthread.php?page=2&t=2122649 | Spanish | Torque app official thread, mixed makes | not checked | No |
+| https://www.alfistas.es/foro-alfistas/threads/torque-pro-elm327.31855/ | Spanish | Alfa Romeo Torque Pro + ELM327 | not comparable | No, title from search \| |
+| https://www.clubtoyota.es/viewtopic.php?t=17832 | Spanish | OBDII reader, Torque and the ECU (Toyota) | unknown | No; site returned an error |
+| https://foro.club-toyota.com.ar/viewtopic.php?t=1539 | Spanish (Argentina) | OBD2 gadgets, Club Toyota Argentina | unknown | No; site returned an error \| |
 | https://community.headlightmag.com/index.php?topic=56467.0 | Thai | gearbox oil temp, Nissan | n/a | Yes |
+| https://github.com/hakandinger/Renault-Nissan-PID-Set | Turkish | Renault/Nissan K9K DPF PID set | not comparable | Yes, read file |
+| https://e-diag.com.ua/ua/a389059-nabory-pid-dlya.html | Ukrainian | 70 Torque csv sets for about 29 brands, 6 Toyota (Axio, Corolla 2.0D, Passo, Prius, Sienta ABS, Vitz) | unknown | Yes, page read; csv files hosted on vagcom.com.ua came back as binary I can't read |
+| https://motorstate.com.ua/ua/info/prohramy-diahnostyky-instruktsiyi-k-line-409-elm327-avtokom-delphi-chast1 | Ukrainian | Diagnostic software guide | n/a | No, title from search \| |
+| https://oto-hui.com/threads/camry-2010-loi-c2126.58030/ | Vietnamese | Camry 2010 fault code C2126 | not comparable | No, title from search |
+| https://www.otofun.net/threads/co-bac-da-lap-thiet-bi-nay-o-viet-nam-chua-a.656766/unread | Vietnamese | OBD device question (otofun) | not comparable | No, title from search |
