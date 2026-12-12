@@ -203,3 +203,13 @@ Only 2 polls per id, so "varies" means it changed between two reads; scales belo
 **Varying single values still undecoded:** 791 22120A 0x042C->0x137F (1068->4991), 701 221F0C-style mirrors handled above. 7B0 220210 and 701 221010 are short constant tables.
 
 Not done: units/scales for 700 block 1C/1B, 701 1BB-series, 791 22120A. These need a logged drive with a known reference (speed, RPM, battery voltage) to correlate.
+
+## 15-minute monitor of the 369 PIDs that have answered (2026-12-12, session 95828349, car driving)
+Group BIGSCAN-monitor-15min (369 ids, turbo), run about 15 min, then disabled. 6,293 polled rows read from the log (t 452-1423 s). All 369 ids replied; about 16 reads each (min 1, max 18). Speed during the run: 70-115 km/h, RPM 1442-2526, load 14.5-99.6%, 12V (221002) 13.8-14.0 V.
+Results: 88 of the 369 changed value, 281 never changed in any read.
+Correlation against 701 22 1F 0D (speed), 1F0C (RPM), 1F04 (load) and 700 221002 (12V), on aligned reads:
+- Confirmed as live signals (corr 1.0, same data): 701 221F0D speed, 221F0C RPM, 221F04 load, 700 221002 battery voltage.
+- Supported: 701 221F11 (mirror of standard PID 11, throttle) tracks load, corr 0.83.
+- Weak, NOT confirmed (corr 0.80-0.87, only 14-25 reads): 700 22107B u16@26 vs RPM 0.87; 701 221603 and 700 22160D vs speed +0.80/+0.82; 701 221627 vs speed -0.81. Too few points and too many fields tested, so these can be chance.
+- No other field correlated above 0.8 with speed, RPM, load or voltage. The 1C-block values and 1B counter tables moved slowly and were not tied to any reference.
+Caveats: scales for anything beyond the mirrors are still unconfirmed. Reads per PID are about 16, so correlation is rough.
