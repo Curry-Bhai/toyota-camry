@@ -418,7 +418,7 @@ Short answer: it is close to a tie between Russian-speaking and English-speaking
 | Language | Pages found | Pages read | Pages with PIDs in the text | PIDs readable | New to this repo | Camry pages | Notes |
 |---|---|---|---|---|---|---|---|
 | Russian (Russia, Ukraine, Belarus, Kazakhstan) | 202 | 36 | 10 | about 97 | 14 | 19 | drive2 FJ Cruiser write-up (about 45 PIDs, 6 ECU headers), Toyota Vista csv (42 lines); most other lists are attachments; drive2 shows only 3 comments per post without sign-in |
-| English (US, UK, India) | 80 (32 on GitHub) | 45 | 8 | about 83 | 3 | 17 | priuschat Prius list (62), gr-zoo GR Yaris (13), Camry trans temp on torque-bhp; OBDb itself is US |
+| English (US, UK, India) | 84 (32 on GitHub) | 47 | 10 | about 89 | 3 | 17 | priuschat Prius list (62), gr-zoo GR Yaris (13), Camry trans temp on torque-bhp; OBDb itself is US |
 | Japanese | 7 | 5 | 0 | 0 in text | 0 | 0 | minkara posts show codes only in screenshots |
 | Spanish (Spain, Argentina) | 5 | 1 | 1 | 3 | 0 | 0 | foro.toyobaru.es GT86, codes already in Main |
 | German, Polish, French, Italian, Dutch, Czech, Hungarian and others | 57 | 12 | 0 | 0 | 0 | 4 | mostly shops and thread titles; motor-talk.de blocked |
@@ -704,6 +704,7 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://www.aulro.com/afvb/archive/index.php/t-268467.html | English | Land Rover custom PIDs for Torque | n/a | No \| |
 | https://www.berlingoforum.com/post-113966.html | English | Citroen Berlingo 1.6HDi Torque PIDs | n/a | No \| |
 | https://www.civicx.com/forum/threads/pids-for-torque-torque-pro.23291/ | English | Honda Civic X Torque PIDs | n/a | No \| |
+| https://www.clublexus.com/forums/rx-3rd-gen-2010-2015/896807-need-help-with-reading-transmission-temperature-from-obd2.html | English | Lexus RX 2010-2015 ATF temp | have (2182, 21D9) | Yes, 5 PID entries in text |
 | https://www.f150gen14.com/forum/threads/torque-pro-custom-pids.14061/ | English | F-150 Gen14 Torque PIDs | n/a | No \| |
 | https://www.f150lightningforum.com/forum/threads/f150-lightning-torque-app-and-pid-list.28216/ | English | F-150 Lightning PID list | n/a | No \| |
 | https://www.ford-trucks.com/forums/1322163-updated-torque-pids.html | English | Ford Super Duty Torque PIDs (15+ pages) | n/a | No \| |
@@ -713,9 +714,12 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://www.newhilux.net/forum/viewtopic.php?p=455737 | English | Hilux/Prado 1GD: 7E0 mode 21 ATF temp, gear, DPF, injector corrections | 7E0 2182/2185 already have; 213D/2138 meaning new (diesel) | No (cited by parhipov/OBDScanner) \| |
 | https://www.priuschat.com/goto/post?id=2775394 | English | PIDs for 2018 Camry LE Hybrid; points to Hybrid Assistant | none posted | Yes |
 | https://www.priuschat.com/goto/post?id=2872762 | English | 2018 Camry LE Hybrid PIDs request; Lexus ES300h PID zip attached | Not checked (zip not readable) | Yes |
+| https://www.siennachat.com/threads/torque-pro-pid-to-display-transmission-temp.69610/ | English | Sienna Torque ATF temp PID | not checked | No, robots.txt unreachable \| |
+| https://www.siennachat.com/threads/transmission-temperature-without-dealer-scanner.77419/ | English | Sienna ATF temp without dealer scanner | not checked | No, not read (same site) \| |
 | https://www.tacomaworld.com/threads/custom-pids-for-torque-pro-app.438689/ | English | Tacoma custom PIDs for Torque Pro (ATF temps 7E0 2182 etc.) | Not checked | No \| |
 | https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/ | English | Tacoma ATF temp PIDs; page 10 lists 221627 and 221628 on header 701 | 701 221627/221628 already have | Yes, page 10 \| |
 | https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/page-3 | English | Tacoma 701 221627 and 221628 transmission temps with formula | have | Yes, 2 PIDs in text \| |
+| https://www.toyota-4runner.org/threads/finding-custom-pid-info-for-torque-app-how.198131/ | English | 4Runner 5th gen custom PIDs for Torque | have (2182) | Yes, 1 PID in text |
 | https://www.toyotanation.com/threads/torque-pro-custom-pids.1645034/ | English | Torque Pro Custom PIDs (Toyota) | Not checked | No, site turned fetch away \| |
 | https://www.toyotanation.com/threads/transmission-temp-pid-for-torquepro.1716419/ | English | Transmission temp PID for Torque Pro | unknown | No, title from search \| |
 | https://www.team-bhp.com/forum/technical-stuff/125767-obd2-parameter-ids-pids-what-they-mean.html | English (India) | OBD2 PIDs and what they mean | unknown | No, title from search \| |
