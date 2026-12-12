@@ -418,7 +418,7 @@ Short answer: it is close to a tie between Russian-speaking and English-speaking
 | Language | Pages found | Pages read | Pages with PIDs in the text | PIDs readable | New to this repo | Camry pages | Notes |
 |---|---|---|---|---|---|---|---|
 | Russian (Russia, Ukraine, Belarus, Kazakhstan) | 202 | 36 | 10 | about 97 | 14 | 19 | drive2 FJ Cruiser write-up (about 45 PIDs, 6 ECU headers), Toyota Vista csv (42 lines); most other lists are attachments; drive2 shows only 3 comments per post without sign-in |
-| English (US, UK, India, Australia) | 93 (33 on GitHub) | 55 | 17 | about 120, many repeats | 3 | 19 | priuschat Prius list (62), GR Yaris lists on gr-zoo and 2m.lt (19 pairs), obd2australia.com.au (12 Toyota entries, Camry 7E0 2182); OBDb itself is US |
+| English (US, UK, India, Australia) | 96 (34 on GitHub) | 58 | 19 | about 125, many repeats | 3 | 20 | priuschat Prius list (62), GR Yaris lists on gr-zoo and 2m.lt (19 pairs), obd2australia.com.au (12 Toyota entries, Camry 7E0 2182); OBDb itself is US |
 | Japanese | 7 | 5 | 0 | 0 in text | 0 | 0 | minkara posts show codes only in screenshots |
 | Spanish (Spain, Argentina) | 5 | 1 | 1 | 3 | 0 | 0 | foro.toyobaru.es GT86, codes already in Main |
 | German, Polish, French, Italian, Dutch, Czech, Hungarian and others | 57 | 12 | 0 | 0 | 0 | 4 | mostly shops and thread titles; motor-talk.de blocked |
@@ -659,6 +659,7 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://forum.ih8mud.com/threads/anyone-know-the-pid-for-trans-temp.900459/ | English | Toyota Land Cruiser 200 | have (7E0 2182, 7E0 2101, 7E1 2182) | Read \| |
 | https://forum.ih8mud.com/threads/custom-pid-for-1kd-ftv-injector-feedback-car-scanner-torque.1384815/ | English | Land Cruiser 150 1KD-FTV injector feedback request | not comparable | Yes, 0 PIDs, question with no answer \| |
 | https://forum.ih8mud.com/threads/torque-pro-custom-pids-for-transmission-temps.1213468 | English | Torque Pro custom PIDs for transmission temps (Land Cruiser) | unknown | No, title from search \| |
+| https://github.com/DaSonOfPoseidon/OBDCracker/issues/96 | English | Toyota Camry 2014 | none | Read (stored copy) |
 | https://github.com/JejuSoul/OBD-PIDs-for-HKMC-EVs | English | Hyundai/Kia EVs | n/a | No \| |
 | https://github.com/OBDb (all 70 Toyota, Lexus and Scion repos) | English | every Toyota, Lexus and Scion model OBDb has | 213 NEW, 75 meaning-new at scanned addresses, 29 new header, 50 in NOT_WORKING | Yes, downloaded and compared |
 | https://github.com/OBDb/Lexus-ES | English | Lexus ES (Camry platform) | 130 already have; 4 in your NOT_WORKING | Yes, compared \| |
@@ -725,10 +726,12 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/ | English | Tacoma ATF temp PIDs; page 10 lists 221627 and 221628 on header 701 | 701 221627/221628 already have | Yes, page 10 \| |
 | https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/page-3 | English | Tacoma 701 221627 and 221628 transmission temps with formula | have | Yes, 2 PIDs in text \| |
 | https://www.toyota-4runner.org/5th-gen-t4rs/154351-5th-gen-extended-pids-torque-app.html | English | Toyota 4Runner 5th gen | not checked (no codes in text) | Read |
+| https://www.toyota-4runner.org/engines-suspension-wheels-tires-audio-accessories/146434-trying-make-sense-t4r-obd-can-pid-codes.html | English | Toyota 4Runner 3rd to 5th gen | have (21D9, 2182, 2101) | Read |
 | https://www.toyota-4runner.org/threads/finding-custom-pid-info-for-torque-app-how.198131/ | English | 4Runner 5th gen custom PIDs for Torque | have (2182) | Yes, 1 PID in text |
 | https://www.toyotanation.com/threads/torque-pro-custom-pids.1645034/ | English | Torque Pro Custom PIDs (Toyota) | Not checked | No, site turned fetch away \| |
 | https://www.toyotanation.com/threads/transmission-temp-pid-for-torquepro.1716419/ | English | Transmission temp PID for Torque Pro | unknown | No, title from search \| |
 | https://obd2australia.com.au/auto-transmission-temperature-pids/ | English (Australia) | 13 brands, 12 Toyota entries incl. Camry, Hilux, Prado, LC100/200, FJ | Toyota: have, except 700 221AAA (in NOT_WORKING) | Read |
+| https://obd2australia.com.au/obd2-pids/ | English (Australia) | Many brands; 15 Toyota entries (2016+ diesel, Land Cruiser, Prado, Hilux) | Toyota: have, except 7E0 2138 (DPF soot load, diesel; address scanned but unnamed in repo) and 700 221AAA (in NOT_WORKING) | Read (first 100,000 characters) \| |
 | https://www.team-bhp.com/forum/technical-stuff/125767-obd2-parameter-ids-pids-what-they-mean.html | English (India) | OBD2 PIDs and what they mean | unknown | No, title from search \| |
 | https://www.team-bhp.com/forum/technical-stuff/20803-obd-board-diagnostics-indian-cars-47.html | English (India) | OBD for Indian cars, 47+ pages | unknown | Yes, 0 PIDs in text; links to other pages |
 | https://n-cars.net/forums/threads/i-finally-found-the-oil-temperature-pid.8469/page-2 | English (Korean cars) | Hyundai N oil temperature PID | not comparable | No, title from search \| |
@@ -740,6 +743,7 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://alflash.com.ua/RX/ScannerPID.pdf | English/Ukrainian site | Toyota Live Data by scan tool display | Not checked | No \| |
 | http://www.amperiste.fr/article/OBD-ELM327-torque-observer-Volt-Ampera | French | Chevrolet Volt/Opel Ampera PIDs in Torque | not comparable | No, title from search \| |
 | https://forum.hardware.fr/hfr/Discussions/Auto-Moto/interfaces-diagnostics-automobiles-sujet_100586_32.htm | French | OBD interfaces and software, ELM327, 30+ pages | unknown | No, title from search \| |
+| https://github.com/jazalizil/toyotaobd | French | Toyota and Lexus 2008+, hybrids (7E2, 7D2, 747) | not checked | Partly (README from stored copy; repo no longer reachable) |
 | https://opel-mokka.forumpro.fr/t1875-tuto-1-6-cdti-surveiller-l-etat-de-son-fap-avec-torque-pro | French | Opel Mokka 1.6 CDTi DPF in Torque Pro | not comparable | No, title from search \| |
 | https://www.208gti.fr/archive/index.php/t-6050.html | French | Torque Pro on Peugeot 208 GTi | not comparable | No, title from search \| |
 | http://www.priusfreunde.de/portal/index.php?Itemid=117&catid=13&func=view&id=173950&option=com_kunena | German | Prius, Auris/Yaris hybrid | not checked | No, the site's robots rules block my fetch |
