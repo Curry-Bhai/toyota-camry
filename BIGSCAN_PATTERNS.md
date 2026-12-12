@@ -43,3 +43,6 @@ Rules, each from the data above:
 5. Priority 4 (882): finish blocks whose hit density is 25% or more (791 12, 701 1F, ...).
 6. Sentinel (636): 790 blocks 2C-FF, low bytes 01, 02, 05. If it finds nothing, blocks above 2B are dropped for good.
 Total 2,635 reads in `bigscan_batches_v4/` (batches 21-27), down from 97,519. 1,442 of them were not in the signalset; they were added to `signalsets/v3/default.json` (115,588 ids now).
+
+## Support bitmask (confirmed 2026-12-12)
+A read of `22 xx 00` returns a 32-byte map of the PIDs in block xx that the module supports. Across all six live modules every known hit is inside its map, and 156 of 167 listed-but-unread PIDs answered when read (93%). This replaces pattern-based guessing: read `xx00` for the block, then read only the listed PIDs. Blocks 2C-FF are not empty: 1A, 1B, 1C, 1F, 23 and F1 have maps on 700/701; F1/F3 on 7B0; F1 on 7C0.

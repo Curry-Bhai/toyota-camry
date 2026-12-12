@@ -173,3 +173,15 @@ Note: 791 block 12 answers 10 of 12 probes, so expand it fully (it is in the ful
 - 791: 220102, 220103, 221004, 22100B, 22100E, 221014, 221015, 22101D, 221200, 221204, 221206, 221209, 22120A, 221222, 221223, 221224, 221225, 221226, 22122A, 22122C, 22122F, 221260, 221261, 221262, 221263, 221264, 221265, 221266, 221F01, 222001, 222800, 222801
 - 7B0: 220100, 220102, 220103
 Support bitmasks: reads of xx00 (e.g. 220100, 221000, 221200, 222000) return a 32-byte map of which PIDs in that block exist (MSB first, bit i = low byte i+1). Checked against all known hits in 11 blocks: no known hit lies outside its mask. Example 700 221000 lists 70 PIDs, 701 221000 lists 02, 10, 11, 1A.
+
+## Batches 22-26 (v5 bitmask sweep, 2026-12-11/12)
+
+Sweeps 1-4 read `22xx00` (the 32-byte support map) for blocks 00-FF on 700, 701, 790, 791, 7B0, 7C0: 1,496 reads, 0 NO DATA. Each module's maps decoded as multi-frame replies (3 header bytes then 32 map bytes, MSB first, bit i = PID low byte i+1).
+
+Maps with at least one PID listed (PID counts): 700 01:5, 700 10:70, 700 11:4, 700 15:7, 700 16:6, 700 1A:2, 700 1B:38, 700 1C:27, 700 1F:52, 700 20:4, 700 23:3, 700 F1:2, 701 01:3, 701 10:4, 701 16:8, 701 1B:19, 701 1C:11, 701 1F:18, 701 23:3, 701 2A:1, 701 2B:1, 701 F1:2, 790 02:1, 790 20:2, 790 F1:1, 791 02:1, 791 12:64, 791 1F:3, 791 28:11, 791 F1:1, 7B0 01:4, 7B0 02:2, 7B0 10:35, 7B0 F1:2, 7B0 F3:1, 7C0 01:4, 7C0 02:4, 7C0 04:2, 7C0 05:4, 7C0 10:8, 7C0 11:2, 7C0 12:3, 7C0 14:2, 7C0 15:1, 7C0 20:4, 7C0 F1:2. Total 454 PIDs listed.
+
+Maps also show blocks above 2B exist: 700 and 701 have blocks 1A/1B/1C/1F/23 and F1 (22F1xx: 81, 86); 7B0 has F1 and F3; 7C0 has F1. Blocks not listed returned rejects (7F 22) for their map read.
+
+Batch 27 (mask-driven read of listed PIDs not yet read and not already named signals, 167 reads, session 95828349): 156 answered, 11 rejected, 0 NO DATA, 167/167 logged. Rejected: 701 222303, 7B0 22F301, 7C0 220201, 7C0 220202, 7C0 220203, 7C0 220402, 7C0 220403, 7C0 220501, 7C0 220502, 7C0 220503, 7C0 220504.
+
+Caveat: the maps are the module's own list, so a PID listed but rejected is conditional (e.g. needs a session or a driving state); a PID not listed has never answered. Ids that were already named signals in the signalset (160) were skipped, not re-read. Units and meanings for the new PIDs are not confirmed.
