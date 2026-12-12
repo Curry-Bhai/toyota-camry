@@ -413,17 +413,17 @@ Source of the commands: 70 OBDb Toyota, Lexus and Scion signalsets (https://gith
 
 ## Which country is best for finding PIDs
 
-Short answer: it is close to a tie between Russian-speaking and English-speaking (mostly US) sites, and Russia is slightly ahead on PIDs that are new to this repo. Once drive2.ru could be read through Chrome, Russian pages gave about as many readable PIDs as English ones. For the Camry itself, both only repeat 21D9 and 2182, which Main already has. 4PDA could not be read: it rate-limited my browser and Chrome too (HTTP 429), and I was not allowed to open it again.
+Short answer: it is close to a tie between Russian-speaking and English-speaking (mostly US) sites, and Russia is slightly ahead on PIDs that are new to this repo. English pages now show more readable PIDs (about 120 against about 97), but most are repeats of codes the repo already has; Russian pages gave more that are new to it (14 against 3). For the Camry itself, both only repeat 21D9 and 2182, which Main already has. 4PDA could not be read: it rate-limited my browser and Chrome too (HTTP 429), and I was not allowed to open it again.
 
 | Language | Pages found | Pages read | Pages with PIDs in the text | PIDs readable | New to this repo | Camry pages | Notes |
 |---|---|---|---|---|---|---|---|
 | Russian (Russia, Ukraine, Belarus, Kazakhstan) | 202 | 36 | 10 | about 97 | 14 | 19 | drive2 FJ Cruiser write-up (about 45 PIDs, 6 ECU headers), Toyota Vista csv (42 lines); most other lists are attachments; drive2 shows only 3 comments per post without sign-in |
-| English (US, UK, India) | 84 (32 on GitHub) | 47 | 10 | about 89 | 3 | 17 | priuschat Prius list (62), gr-zoo GR Yaris (13), Camry trans temp on torque-bhp; OBDb itself is US |
+| English (US, UK, India, Australia) | 93 (33 on GitHub) | 55 | 17 | about 120, many repeats | 3 | 19 | priuschat Prius list (62), GR Yaris lists on gr-zoo and 2m.lt (19 pairs), obd2australia.com.au (12 Toyota entries, Camry 7E0 2182); OBDb itself is US |
 | Japanese | 7 | 5 | 0 | 0 in text | 0 | 0 | minkara posts show codes only in screenshots |
 | Spanish (Spain, Argentina) | 5 | 1 | 1 | 3 | 0 | 0 | foro.toyobaru.es GT86, codes already in Main |
 | German, Polish, French, Italian, Dutch, Czech, Hungarian and others | 57 | 12 | 0 | 0 | 0 | 4 | mostly shops and thread titles; motor-talk.de blocked |
 
-New to this repo from Russian pages: 726 2813 to 2816 (tyre pressure, FJ Cruiser 2010+), 7E1 2185 as a header, and 9 old Toyota mode 01 codes from the Vista list (01B2, 01B3, 01E4, 01E7, 01E8, 01F7, 01F8, 01F9, 01FE), which likely only work on pre-CAN Toyotas. From English pages: 700 221F87, 221BE1 and 221F07 (GR Yaris).
+New to this repo from Russian pages: 726 2813 to 2816 (tyre pressure, FJ Cruiser 2010+), 7E1 2185 as a header, and 9 old Toyota mode 01 codes from the Vista list (01B2, 01B3, 01E4, 01E7, 01E8, 01F7, 01F8, 01F9, 01FE), which likely only work on pre-CAN Toyotas. From English pages: 700 221F87, 221BE1 and 221F07 (GR Yaris; the 2m.lt blog lists the same three and names 221F87 Intake Manifold Absolute Pressure).
 
 Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are already in OBDb; its author says the pre-2010 codes came from Car Scanner Pro's built-in database. The same four Toyota Torque file sets (Prius 2, Corolla 1CD-FTV, Cami/Terios, Sienta ABS) appear in both a 2015 drive2 catalog and the Ukrainian e-diag.com.ua catalog. Many Russian Camry owners use Car Scanner profiles instead of writing PIDs out. A Ukrainian Renault K9K list (199 PIDs, Russian names) shares 161 PIDs with a Turkish repo; which came first is not confirmed.
 
@@ -655,6 +655,8 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://euro.lexusownersclub.com/forums/index.php?/topic/40923-torque-pro-pids/ | English | Lexus (Europe) | not checked | No, title from search |
 | https://forum.hptuners.com/showthread.php?94196-knock-feedback-amp-KCLV | English | Toyota knock feedback / KCLV 7E0 21B2 | 7E0 21B2 already have | No \| |
 | https://forum.ih8mud.com/threads/100-series-and-lx470-pids-odb2-gauges.986326/page-2 | English | Land Cruiser 100 / LX470 21D9 trans temp | have 21D9 | Yes, 2 PIDs in text \| |
+| https://forum.ih8mud.com/threads/200-series-obd-pids-for-atf-temp.1070270/ | English | Toyota Land Cruiser 200 | have (7E1 21D9, 7E1 2182) | Read \| |
+| https://forum.ih8mud.com/threads/anyone-know-the-pid-for-trans-temp.900459/ | English | Toyota Land Cruiser 200 | have (7E0 2182, 7E0 2101, 7E1 2182) | Read \| |
 | https://forum.ih8mud.com/threads/custom-pid-for-1kd-ftv-injector-feedback-car-scanner-torque.1384815/ | English | Land Cruiser 150 1KD-FTV injector feedback request | not comparable | Yes, 0 PIDs, question with no answer \| |
 | https://forum.ih8mud.com/threads/torque-pro-custom-pids-for-transmission-temps.1213468 | English | Torque Pro custom PIDs for transmission temps (Land Cruiser) | unknown | No, title from search \| |
 | https://github.com/JejuSoul/OBD-PIDs-for-HKMC-EVs | English | Hyundai/Kia EVs | n/a | No \| |
@@ -683,6 +685,7 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://github.com/gerdbremer/Prius-gen2-torque-PIDs | English | Prius NHW20 | to check | No \| |
 | https://github.com/ieepirzy/hudson | English | 2AZ-FE Camry/RAV4 2006-2011 | 7E0 2110 and 21D9 already have; 22 01xx IDs unproven | Yes |
 | https://github.com/kutasg/Prius-gen1-torque-PIDs | English | Prius NHW11 | to check | No \| |
+| https://github.com/meatpiHQ/wican-fw/discussions/509 | English | Toyota RAV4 Hybrid 2020 | have (7C0 221022 fuel level) | Read \| |
 | https://github.com/miskibin/obd2-dashboard/blob/main/docs/research-multibrand-extended-pids.md | English | many makes, Toyota section | 21 51, 21 82, 22 1002 and hybrid 1F5B/1F9A/10B2 rows come from OBDb; nothing new | Yes |
 | https://github.com/proatwork/toyota-1kd-ftv-obd2-pids | English | Prado J150 1KD-FTV/A750F, every value the ECUs expose | to check | No \| |
 | https://github.com/rogerneumann/autovakt | English | App with Toyota profiles incl. camry.json | have (standard mode 01 only) | Yes, camry.json read |
@@ -703,6 +706,7 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://www.audizine.com/threads/torque-non-standard-pids.920460/ | English | Audi non-standard Torque PIDs | n/a | No \| |
 | https://www.aulro.com/afvb/archive/index.php/t-268467.html | English | Land Rover custom PIDs for Torque | n/a | No \| |
 | https://www.berlingoforum.com/post-113966.html | English | Citroen Berlingo 1.6HDi Torque PIDs | n/a | No \| |
+| https://www.camryforums.com/forum/general-tech-8/transmission-temperature-obdii-port-50389/ | English | Toyota Camry 2014.5 2.5L | have (21D9, 2182) | Read |
 | https://www.civicx.com/forum/threads/pids-for-torque-torque-pro.23291/ | English | Honda Civic X Torque PIDs | n/a | No \| |
 | https://www.clublexus.com/forums/rx-3rd-gen-2010-2015/896807-need-help-with-reading-transmission-temperature-from-obd2.html | English | Lexus RX 2010-2015 ATF temp | have (2182, 21D9) | Yes, 5 PID entries in text |
 | https://www.f150gen14.com/forum/threads/torque-pro-custom-pids.14061/ | English | F-150 Gen14 Torque PIDs | n/a | No \| |
@@ -717,14 +721,19 @@ Copies: 21 of the 26 header and PID pairs in the Russian FJ Cruiser write-up are
 | https://www.siennachat.com/threads/torque-pro-pid-to-display-transmission-temp.69610/ | English | Sienna Torque ATF temp PID | not checked | No, robots.txt unreachable \| |
 | https://www.siennachat.com/threads/transmission-temperature-without-dealer-scanner.77419/ | English | Sienna ATF temp without dealer scanner | not checked | No, not read (same site) \| |
 | https://www.tacomaworld.com/threads/custom-pids-for-torque-pro-app.438689/ | English | Tacoma custom PIDs for Torque Pro (ATF temps 7E0 2182 etc.) | Not checked | No \| |
+| https://www.tacomaworld.com/threads/tech-question-pid-values-for-veepeak-transmission-temperture.730670/ | English | Toyota Tacoma 2016 and 2021, Tundra 2020 | have (701 221627, 221628) | Read |
 | https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/ | English | Tacoma ATF temp PIDs; page 10 lists 221627 and 221628 on header 701 | 701 221627/221628 already have | Yes, page 10 \| |
 | https://www.tacomaworld.com/threads/transmission-fluid-temperature-pids-for-torque-pro-and-now-apple.513531/page-3 | English | Tacoma 701 221627 and 221628 transmission temps with formula | have | Yes, 2 PIDs in text \| |
+| https://www.toyota-4runner.org/5th-gen-t4rs/154351-5th-gen-extended-pids-torque-app.html | English | Toyota 4Runner 5th gen | not checked (no codes in text) | Read |
 | https://www.toyota-4runner.org/threads/finding-custom-pid-info-for-torque-app-how.198131/ | English | 4Runner 5th gen custom PIDs for Torque | have (2182) | Yes, 1 PID in text |
 | https://www.toyotanation.com/threads/torque-pro-custom-pids.1645034/ | English | Torque Pro Custom PIDs (Toyota) | Not checked | No, site turned fetch away \| |
 | https://www.toyotanation.com/threads/transmission-temp-pid-for-torquepro.1716419/ | English | Transmission temp PID for Torque Pro | unknown | No, title from search \| |
+| https://obd2australia.com.au/auto-transmission-temperature-pids/ | English (Australia) | 13 brands, 12 Toyota entries incl. Camry, Hilux, Prado, LC100/200, FJ | Toyota: have, except 700 221AAA (in NOT_WORKING) | Read |
 | https://www.team-bhp.com/forum/technical-stuff/125767-obd2-parameter-ids-pids-what-they-mean.html | English (India) | OBD2 PIDs and what they mean | unknown | No, title from search \| |
 | https://www.team-bhp.com/forum/technical-stuff/20803-obd-board-diagnostics-indian-cars-47.html | English (India) | OBD for Indian cars, 47+ pages | unknown | Yes, 0 PIDs in text; links to other pages |
 | https://n-cars.net/forums/threads/i-finally-found-the-oil-temperature-pid.8469/page-2 | English (Korean cars) | Hyundai N oil temperature PID | not comparable | No, title from search \| |
+| https://2m.lt/blog/reverse-engineering-pids/ | English (Lithuania) | Toyota GR Yaris | 15 have, 1 in NOT_WORKING (7C0 221023), 3 addresses scanned but unnamed in repo: 700 221F87 (named Intake Manifold Absolute Pressure, no formula), 700 221BE1, 700 221F07 (both unnamed) | Read |
+| https://www.gr-yaris.co.uk/threads/reverse-engineering-pids.4680/page-8 | English (UK) | Toyota GR Yaris | not checked | Blocked (paywall redirect) \| |
 | https://github.com/Zariweya/OBD-PIDs-for-HKMC-EVs | English/Korean | Hyundai/Kia EV PIDs | not comparable | No, from search \| |
 | https://github.com/spidero/obdruid | English/Polish | Toyota (40 OBDb repos merged) | nothing beyond OBDb (it is converted from OBDb) | Yes |
 | https://alflash.com.ua/OBDII/PIDs.pdf | English/Ukrainian site | Toyota/Lexus generic OBD items with Toyota names | none | Yes |
